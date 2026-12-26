@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenKey Properties | Homes, Apartments &amp; Plots for Sale — Demo Website</title>
+<meta name="description" content="GreenKey Properties helps you buy and rent verified homes, apartments and plots with clear prices, honest advice and easy visit booking. Demo website with sample content.">
+<link rel="canonical" href="https://muhammadaliprofser.github.io/realestate-demo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GreenKey Properties">
+<meta property="og:title" content="GreenKey Properties | Find a Home You Will Love">
+<meta property="og:description" content="Verified homes, apartments and plots with clear prices in Rs, an easy monthly payment calculator and one-tap visit booking.">
+<meta property="og:url" content="https://muhammadaliprofser.github.io/realestate-demo/">
+<meta property="og:image" content="https://muhammadaliprofser.github.io/realestate-demo/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GreenKey Properties | Find a Home You Will Love">
+<meta name="twitter:description" content="Verified homes, apartments and plots with clear prices, a monthly payment calculator and easy visit booking.">
+<meta name="twitter:image" content="https://muhammadaliprofser.github.io/realestate-demo/og-image.svg">
+<meta name="theme-color" content="#0d3b21">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' https://wa.me">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Analytics placeholder: add the client's Google Analytics tag here after launch. No tracking ID is installed in this demo. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"GreenKey Properties","description":"Demo real estate agency website with sample content.","url":"https://muhammadaliprofser.github.io/realestate-demo/","telephone":"+92-300-1234567","priceRange":"Rs 45 Lakh - Rs 6.5 Crore","address":{"@type":"PostalAddress","streetAddress":"12 Main Boulevard, Gulberg III","addressLocality":"Lahore","addressCountry":"PK"},"openingHours":"Mo-Sa 09:00-20:00","areaServed":"Lahore"}
+</script>
+<style>
+:root{
+--forest:#14532d;--forest-deep:#0d3b21;--forest-mid:#1e6b45;--forest-soft:#e3efe4;--forest-tint:#b9d6bf;
+--cream:#faf6ec;--cream-2:#f3ead6;--paper:#fffdf7;--coral:#c73e1d;--coral-dark:#a93215;--coral-soft:#fdeee7;--coral-bright:#ff8a66;
+--ink:#1c2a20;--muted:#4c5a4f;--line:#ddd5bf;--gold:#b8862b;
+--bg:var(--cream);--surface:var(--paper);--surface-2:#fff;--text:var(--ink);--text-2:var(--muted);
+--header-bg:rgba(250,246,236,.92);--shadow:0 18px 40px -18px rgba(13,59,33,.35);--shadow-sm:0 8px 22px -10px rgba(13,59,33,.28);
+--gutter:clamp(16px,4vw,44px);--maxw:1220px;--radius:18px;--radius-lg:26px;
+--fs-hero:clamp(2rem,4.6vw,3.6rem);--fs-h2:clamp(1.55rem,3vw,2.35rem);--fs-h3:clamp(1.05rem,1.6vw,1.25rem);--fs-body:clamp(.95rem,1.05vw,1.02rem);
+--ease:cubic-bezier(.22,1,.36,1);--focus:0 0 0 3px var(--cream),0 0 0 6px var(--coral);
+}
+html[data-theme="dark"]{
+--bg:#0c1a11;--surface:#12261a;--surface-2:#17301f;--text:#f2ecdc;--text-2:#c3cdbd;--line:#2a4633;
+--header-bg:rgba(12,26,17,.92);--forest-soft:#17301f;--coral-soft:#3a211a;--cream-2:#17301f;
+--shadow:0 18px 40px -18px rgba(0,0,0,.7);--shadow-sm:0 8px 22px -10px rgba(0,0,0,.6);--focus:0 0 0 3px #0c1a11,0 0 0 6px var(--coral-bright);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:"Figtree",system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:var(--fs-body);line-height:1.6;overflow-x:clip;transition:background .35s,color .35s}
+h1,h2,h3,.serif{font-family:"Fraunces",Georgia,serif;line-height:1.12;letter-spacing:-.01em}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:none}
+:focus-visible{outline:none;box-shadow:var(--focus);border-radius:8px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--forest-deep);color:#fff;padding:10px 18px;border-radius:10px;z-index:200}
+.skip:focus{left:8px}
+/* Skeleton */
+#skeleton{position:fixed;inset:0;background:var(--cream);z-index:300;display:flex;flex-direction:column;gap:18px;padding:90px var(--gutter);transition:opacity .5s var(--ease),visibility .5s}
+#skeleton.done{opacity:0;visibility:hidden}
+.sk{border-radius:16px;background:linear-gradient(100deg,#e9e0c9 40%,#f7f0dd 55%,#e9e0c9 70%);background-size:200% 100%;animation:shimmer 1.2s infinite}
+@keyframes shimmer{to{background-position:-200% 0}}
+.sk-bar{height:26px;width:min(420px,80%)}.sk-hero{height:min(46vh,380px)}.sk-row{display:flex;gap:18px}.sk-card{flex:1;height:150px}
+/* Scroll progress */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--coral);z-index:160}
+/* Header */
+header{position:sticky;top:0;z-index:120;background:var(--header-bg);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar{background:var(--forest-deep);color:#e9f2e4;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+.topbar a{font-weight:700;color:#fff}
+.demo-tag{background:var(--coral);color:#fff;padding:1px 10px;border-radius:99px;font-weight:700}
+.navbar{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Fraunces",serif;font-weight:700;font-size:1.28rem;color:var(--forest-deep);white-space:nowrap}
+html[data-theme="dark"] .logo{color:#f2ecdc}
+.logo-mark{width:40px;height:40px;border-radius:12px;background:var(--forest);display:grid;place-items:center;box-shadow:0 4px 0 var(--forest-deep);flex:none}
+.logo small{display:block;font-family:"Figtree",sans-serif;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--coral);font-weight:800}
+nav.main{display:flex;gap:4px;margin-left:auto;align-items:center}
+nav.main>a,nav.main .mega-btn{padding:9px 13px;border-radius:11px;font-weight:600;color:var(--text);position:relative}
+nav.main>a:hover,nav.main .mega-btn:hover{background:var(--forest-soft)}
+nav.main>a.active{color:var(--forest);background:var(--forest-soft)}
+html[data-theme="dark"] nav.main>a.active{color:#a9d8b4}
+.head-actions{display:flex;gap:8px;align-items:center;margin-left:6px}
+.icon-btn{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line);position:relative;transition:transform .15s}
+.icon-btn:active{transform:scale(.92)}
+.icon-btn .count{position:absolute;top:-6px;right:-6px;background:var(--coral);color:#fff;font-size:.68rem;font-weight:800;min-width:19px;height:19px;border-radius:99px;display:grid;place-items:center;padding:0 4px}
+#themeToggle.squash{animation:squash .45s var(--ease)}
+@keyframes squash{30%{transform:scale(1.18,.72)}60%{transform:scale(.88,1.12)}}
+#burger{display:none}
+.search-expand{display:flex;align-items:center;overflow:hidden;max-width:0;transition:max-width .45s var(--ease)}
+.search-expand.open{max-width:260px}
+.search-expand input{width:240px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--text);font:inherit}
+/* Mega menu */
+.mega-wrap{position:relative}
+.mega{position:absolute;top:calc(100% + 12px);left:50%;transform:translate(-50%,10px);width:min(640px,92vw);background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:22px;opacity:0;visibility:hidden;transition:.3s var(--ease);z-index:130}
+.mega.open{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.mega-grid{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:20px}
+.mega h4{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:10px}
+.mega a{display:block;padding:7px 10px;border-radius:9px;font-weight:600}
+.mega a:hover{background:var(--forest-soft)}
+.mega a span{display:block;font-size:.8rem;color:var(--text-2);font-weight:500}
+.mega-feature{border-radius:14px;overflow:hidden;position:relative;min-height:150px;background:linear-gradient(140deg,var(--forest),var(--coral-dark))}
+.mega-feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mega-feature div{position:absolute;left:0;right:0;bottom:0;padding:12px;background:linear-gradient(transparent,rgba(10,30,18,.88));color:#fff;font-weight:700}
+.mega-feature div span{display:block;font-size:.8rem;font-weight:500;color:#ffe2d6}
+/* Mobile menu */
+#mobileMenu{display:none;border-top:1px solid var(--line);padding:12px var(--gutter) 18px;background:var(--surface)}
+#mobileMenu.open{display:block}
+#mobileMenu a{display:block;padding:12px 10px;font-weight:700;border-radius:10px}
+#mobileMenu a:hover{background:var(--forest-soft)}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:14px;font-weight:800;font-size:1rem;transition:transform .15s,box-shadow .15s,background .2s;border:2px solid transparent;justify-content:center}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 5px 0 var(--coral-dark)}
+.btn-coral:hover{background:#d64a28;transform:translateY(-1px);box-shadow:0 6px 0 var(--coral-dark)}
+.btn-coral:active{transform:translateY(4px);box-shadow:0 1px 0 var(--coral-dark)}
+.btn-forest{background:var(--forest);color:#fff;box-shadow:0 5px 0 var(--forest-deep)}
+.btn-forest:hover{background:var(--forest-mid);transform:translateY(-1px)}
+.btn-forest:active{transform:translateY(4px);box-shadow:0 1px 0 var(--forest-deep)}
+.btn-ghost{background:transparent;border-color:var(--forest);color:var(--forest)}
+html[data-theme="dark"] .btn-ghost{border-color:var(--forest-tint);color:#cde6d2}
+.btn-ghost:hover{background:var(--forest-soft)}
+.btn-cream{background:var(--cream);color:var(--forest-deep);box-shadow:0 5px 0 #cbbd97}
+.btn-cream:active{transform:translateY(4px);box-shadow:0 1px 0 #cbbd97}
+.btn-sm{padding:9px 16px;font-size:.9rem;border-radius:11px}
+.btn[disabled]{opacity:.65;cursor:wait}
+.btn .spin{width:16px;height:16px;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:rot .7s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+/* Pages */
+.page{display:none}
+.page.active{display:block;animation:pageIn .45s var(--ease)}
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}}
+.crumbs{font-size:.85rem;color:var(--text-2);padding:16px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.crumbs a{font-weight:700;color:var(--forest)}
+html[data-theme="dark"] .crumbs a{color:#a9d8b4}
+.section{padding:clamp(44px,7vw,84px) 0}
+.section-head{max-width:680px;margin-bottom:34px}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--coral);margin-bottom:10px}
+.section-head h2{font-size:var(--fs-h2);margin-bottom:10px}
+.section-head p{color:var(--text-2)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+/* Hero */
+.hero{position:relative;background:linear-gradient(160deg,var(--cream) 55%,var(--cream-2));overflow:hidden}
+html[data-theme="dark"] .hero{background:linear-gradient(160deg,#0c1a11 55%,#12261a)}
+.hero-orb{position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+.orb1{width:340px;height:340px;background:radial-gradient(circle,rgba(30,107,69,.22),transparent 70%);top:-110px;right:6%}
+.orb2{width:260px;height:260px;background:radial-gradient(circle,rgba(232,93,61,.2),transparent 70%);bottom:-90px;left:-40px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(26px,4.5vh,52px);padding-bottom:clamp(34px,6vh,64px);position:relative}
+.hero-copy{min-width:0}
+.hero h1{font-size:var(--fs-hero);margin:12px 0 14px}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero-sub{color:var(--text-2);font-size:1.08rem;max-width:520px;margin-bottom:24px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-proof{display:flex;gap:22px;margin-top:26px;flex-wrap:wrap}
+.hero-proof div strong{display:block;font-size:1.3rem;font-family:"Fraunces",serif;color:var(--forest)}
+html[data-theme="dark"] .hero-proof div strong{color:#a9d8b4}
+.hero-proof div span{font-size:.82rem;color:var(--text-2);font-weight:600}
+.hero-visual{position:relative;min-width:0;perspective:1100px}
+.hero-photo{border-radius:180px 180px 26px 26px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/4.4;max-height:560px;width:100%;background:linear-gradient(150deg,var(--forest-mid),var(--coral-dark));transform-style:preserve-3d;transition:transform .35s var(--ease)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.94) contrast(1.03)}
+.hero-ring{position:absolute;width:170px;height:170px;border:22px solid var(--cream-2);border-radius:50%;top:-34px;right:-14px;z-index:-1}
+.glass{position:absolute;background:rgba(255,253,247,.88);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.7);border-radius:16px;box-shadow:var(--shadow-sm);padding:12px 16px;color:var(--ink);z-index:3}
+html[data-theme="dark"] .glass{background:rgba(23,48,31,.9);color:#f2ecdc;border-color:#2a4633}
+.glass strong{display:block;font-size:1rem}
+.glass span{font-size:.8rem;color:var(--muted)}
+html[data-theme="dark"] .glass span{color:#c3cdbd}
+.glass-price{left:-16px;bottom:64px;animation:floaty 5s ease-in-out infinite}
+.glass-price strong{color:var(--coral);font-size:1.15rem}
+.glass-rating{right:-8px;top:52px;animation:floaty 6s ease-in-out infinite reverse}
+@keyframes floaty{50%{transform:translateY(-9px)}}
+.stars{color:var(--gold);letter-spacing:2px;font-size:.9rem}
+/* Search bar */
+.searchbar{margin-top:-30px;position:relative;z-index:5;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:16px;display:grid;grid-template-columns:1.6fr 1fr 1fr auto;gap:12px;align-items:end}
+.field label{display:block;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--text-2);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface-2);color:var(--text);font:inherit}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--forest-mid);box-shadow:0 0 0 3px var(--forest-soft)}
+.field .err{display:none;color:var(--coral);font-size:.82rem;font-weight:700;margin-top:5px}
+.field.invalid input,.field.invalid select{border-color:var(--coral)}
+.field.invalid .err{display:block}
+/* Property cards */
+.prop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.prop-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .3s var(--ease),box-shadow .3s;transform-style:preserve-3d;will-change:transform}
+.prop-card:hover{box-shadow:var(--shadow)}
+.prop-media{position:relative;aspect-ratio:16/10.5;background:linear-gradient(140deg,var(--forest-mid),var(--forest-deep) 60%,var(--coral-dark));overflow:hidden}
+.prop-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease);filter:saturate(.94) contrast(1.03)}
+.prop-card:hover .prop-media img{transform:scale(1.06)}
+.prop-tag{position:absolute;top:14px;left:14px;background:var(--forest-deep);color:#fff;font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+.prop-tag.rent{background:var(--coral)}
+.fav-btn{position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;background:rgba(255,253,247,.92);display:grid;place-items:center;box-shadow:var(--shadow-sm);z-index:2}
+.fav-btn svg path{fill:none;stroke:var(--coral);stroke-width:2;transition:.3s}
+.fav-btn.on svg path{fill:var(--coral)}
+.fav-btn.pop{animation:heartPop .5s var(--ease)}
+@keyframes heartPop{35%{transform:scale(1.35)}65%{transform:scale(.9)}}
+.prop-body{padding:20px}
+.prop-price{font-family:"Fraunces",serif;font-size:1.45rem;font-weight:700;color:var(--forest)}
+html[data-theme="dark"] .prop-price{color:#a9d8b4}
+.prop-price small{font-family:"Figtree",sans-serif;font-size:.8rem;color:var(--text-2);font-weight:600}
+.prop-body h3{font-size:var(--fs-h3);margin:4px 0 2px}
+.prop-loc{color:var(--text-2);font-size:.92rem;display:flex;gap:6px;align-items:center}
+.prop-specs{display:flex;gap:16px;margin:14px 0;padding-top:14px;border-top:1px dashed var(--line);font-size:.88rem;font-weight:600;color:var(--text-2);flex-wrap:wrap}
+.prop-specs span{display:inline-flex;gap:6px;align-items:center}
+.prop-actions{display:flex;gap:10px}
+.prop-actions .btn{flex:1}
+/* Filters */
+.filters{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow-sm);margin-bottom:26px;display:grid;gap:16px}
+.pill-row{position:relative;display:flex;gap:6px;flex-wrap:wrap;background:var(--forest-soft);padding:5px;border-radius:99px;width:fit-content;max-width:100%}
+.pill-glide{position:absolute;top:5px;left:5px;height:calc(100% - 10px);background:var(--forest);border-radius:99px;transition:left .4s var(--ease),width .4s var(--ease);z-index:0}
+.pill{position:relative;z-index:1;padding:8px 18px;border-radius:99px;font-weight:700;color:var(--forest-deep);transition:color .3s;white-space:nowrap}
+html[data-theme="dark"] .pill{color:#cde6d2}
+.pill.on{color:#fff}
+.filter-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:14px}
+.results-line{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.results-line strong{font-family:"Fraunces",serif;font-size:1.15rem}
+.empty{display:none;text-align:center;padding:56px 20px;background:var(--surface);border:1.5px dashed var(--line);border-radius:var(--radius-lg)}
+.empty.show{display:block}
+.empty h3{font-size:1.4rem;margin-bottom:8px}
+.empty p{color:var(--text-2);margin-bottom:18px}
+/* Bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(150px,auto);gap:18px}
+.bento-cell{border-radius:var(--radius-lg);padding:26px;position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.bento-cell h3{font-size:1.3rem;margin-bottom:8px}
+.bento-cell p{color:var(--text-2);font-size:.94rem}
+.bento-big{grid-column:span 2;grid-row:span 2;padding:0;min-height:340px;background:linear-gradient(150deg,var(--forest-mid),var(--coral-dark))}
+.bento-big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bento-big .bento-cap{position:absolute;left:0;right:0;bottom:0;padding:26px;background:linear-gradient(transparent,rgba(10,30,18,.9));color:#fff}
+.bento-big .bento-cap p{color:#e6efe2}
+.bento-forest{background:var(--forest);color:#fff;border:none}
+.bento-forest p{color:#d7e8d8}
+.bento-coral{background:var(--coral);color:#fff;border:none}
+.bento-coral p{color:#ffe3d9}
+.bento-wide{grid-column:span 2}
+.bento-num{font-family:"Fraunces",serif;font-size:2.4rem;font-weight:700;line-height:1}
+.bento-icon{width:48px;height:48px;border-radius:14px;background:var(--coral-soft);display:grid;place-items:center;margin-bottom:14px}
+.bento-forest .bento-icon,.bento-coral .bento-icon{background:rgba(255,255,255,.16)}
+/* Rail */
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail.dragging{cursor:grabbing;scroll-snap-type:none}
+.rail>*{scroll-snap-align:start;flex:0 0 min(340px,86vw)}
+.area-card{border-radius:var(--radius-lg);overflow:hidden;position:relative;aspect-ratio:4/3.1;background:linear-gradient(150deg,var(--forest),var(--coral-dark));box-shadow:var(--shadow-sm)}
+.area-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.area-card:hover img{transform:scale(1.07)}
+.area-cap{position:absolute;left:0;right:0;bottom:0;padding:20px;background:linear-gradient(transparent,rgba(10,30,18,.9));color:#fff}
+.area-cap h3{font-size:1.35rem}
+.area-cap span{font-size:.88rem;color:#ffe2d6;font-weight:600}
+/* Fan-out */
+.fan{display:flex;justify-content:center;padding:26px 0 8px}
+.fan-card{width:min(240px,42vw);aspect-ratio:3/4;border-radius:20px;overflow:hidden;position:relative;box-shadow:var(--shadow);margin:0 -26px;transition:transform .5s var(--ease);background:linear-gradient(150deg,var(--forest-mid),var(--coral-dark));border:4px solid var(--paper)}
+.fan-card img{width:100%;height:100%;object-fit:cover}
+.fan-card span{position:absolute;left:0;right:0;bottom:0;padding:14px;background:linear-gradient(transparent,rgba(10,30,18,.88));color:#fff;font-weight:800;font-size:.92rem}
+.fan-card:nth-child(1){transform:rotate(-9deg) translateY(14px)}
+.fan-card:nth-child(2){transform:rotate(-3deg);z-index:2}
+.fan-card:nth-child(3){transform:rotate(3deg);z-index:3}
+.fan-card:nth-child(4){transform:rotate(9deg) translateY(14px)}
+.fan:hover .fan-card{transform:rotate(0) translateY(0);margin:0 6px}
+/* Agents */
+.agent-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.agent-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px;text-align:center;box-shadow:var(--shadow-sm);transition:transform .3s var(--ease)}
+.agent-card:hover{transform:translateY(-6px)}
+.agent-ava{width:104px;height:104px;border-radius:50%;object-fit:cover;margin:0 auto 16px;border:4px solid var(--cream-2);box-shadow:var(--shadow-sm);background:linear-gradient(140deg,var(--forest-tint),var(--coral-bright))}
+.agent-card h3{font-size:1.3rem}
+.agent-role{color:var(--coral);font-weight:800;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase}
+.agent-card p{color:var(--text-2);font-size:.93rem;margin:10px 0 16px}
+.agent-stats{display:flex;justify-content:center;gap:22px;margin-bottom:18px}
+.agent-stats div strong{display:block;font-family:"Fraunces",serif;font-size:1.15rem;color:var(--forest)}
+html[data-theme="dark"] .agent-stats div strong{color:#a9d8b4}
+.agent-stats div span{font-size:.76rem;color:var(--text-2);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+/* Calculator */
+.calc-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+.calc-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:30px;box-shadow:var(--shadow-sm)}
+.calc-row{margin-bottom:22px}
+.calc-row .calc-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:12px}
+.calc-row label{font-weight:700}
+.calc-row output{font-family:"Fraunces",serif;font-weight:700;color:var(--forest);font-size:1.12rem;white-space:nowrap}
+html[data-theme="dark"] .calc-row output{color:#a9d8b4}
+input[type=range]{width:100%;accent-color:var(--coral);height:28px}
+.calc-result{background:var(--forest-deep);color:#fff;border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.calc-result::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,102,.35),transparent 70%);top:-70px;right:-60px}
+.calc-result .monthly{font-family:"Fraunces",serif;font-size:clamp(2.1rem,4vw,3rem);font-weight:700;line-height:1.05;margin:8px 0 4px;position:relative;z-index:1}
+.calc-result p{color:#d7e8d8;position:relative;z-index:1}
+.legend{display:grid;gap:10px;margin:22px 0;position:relative;z-index:1}
+.legend div{display:flex;justify-content:space-between;gap:14px;font-size:.95rem}
+.legend i{width:12px;height:12px;border-radius:4px;display:inline-block;margin-right:8px}
+.legend-bar{display:flex;height:14px;border-radius:99px;overflow:hidden;margin-bottom:6px;position:relative;z-index:1}
+.legend-bar i{display:block;height:100%;transition:width .5s var(--ease)}
+/* Forms */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-grid .full{grid-column:1/-1}
+.hp{position:absolute;left:-9999px;opacity:0;height:0}
+.check{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-size:.93rem;color:var(--text-2)}
+.check input{position:absolute;opacity:0}
+.check .box{width:24px;height:24px;flex:none;border:2px solid var(--forest-mid);border-radius:7px;display:grid;place-items:center;transition:.2s;background:var(--surface-2)}
+.check .box svg{opacity:0;transform:scale(.4);transition:.2s var(--ease)}
+.check input:checked+.box{background:var(--forest);border-color:var(--forest)}
+.check input:checked+.box svg{opacity:1;transform:scale(1)}
+.check input:focus-visible+.box{box-shadow:var(--focus)}
+/* Saved lists + hold delete */
+.saved-item{display:flex;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px;box-shadow:var(--shadow-sm)}
+.saved-item img{width:86px;height:64px;object-fit:cover;border-radius:12px;flex:none;background:linear-gradient(140deg,var(--forest-mid),var(--coral-dark))}
+.saved-item .grow{flex:1;min-width:0}
+.saved-item h4{font-family:"Fraunces",serif;font-size:1.05rem}
+.saved-item p{color:var(--text-2);font-size:.88rem}
+.hold-btn{position:relative;overflow:hidden;border:2px solid var(--coral);color:var(--coral);font-weight:800;padding:9px 16px;border-radius:11px;flex:none;user-select:none;-webkit-user-select:none;touch-action:none}
+.hold-btn .fill{position:absolute;inset:0;background:var(--coral);transform:scaleX(0);transform-origin:left}
+.hold-btn span{position:relative;z-index:1;transition:color .2s}
+.hold-btn.holding span{color:#fff}
+/* FAQ */
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;gap:16px;align-items:center;text-align:left;padding:19px 22px;font-weight:800;font-size:1.02rem}
+.faq-q .chev{transition:transform .35s var(--ease);flex:none;color:var(--coral)}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.faq-a p{padding:0 22px 20px;color:var(--text-2)}
+/* Testimonials */
+.testi{background:linear-gradient(150deg,var(--forest-deep),var(--forest));color:#fff;border-radius:var(--radius-lg);padding:clamp(30px,5vw,54px);position:relative;overflow:hidden}
+.testi blockquote{font-family:"Fraunces",serif;font-size:clamp(1.25rem,2.4vw,1.8rem);line-height:1.35;max-width:760px}
+.testi-person{display:flex;gap:14px;align-items:center;margin-top:24px}
+.testi-person img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.5)}
+.testi-person span{display:block;color:#cfe3d2;font-size:.88rem}
+.testi-dots{display:flex;gap:8px;margin-top:26px}
+.testi-dots button{width:34px;height:6px;border-radius:99px;background:rgba(255,255,255,.35);transition:.3s}
+.testi-dots button.on{background:var(--coral-bright);width:52px}
+/* CTA band */
+.cta-band{background:var(--coral);border-radius:var(--radius-lg);padding:clamp(30px,5vw,52px);color:#fff;display:flex;justify-content:space-between;gap:26px;align-items:center;flex-wrap:wrap;box-shadow:0 8px 0 var(--coral-dark)}
+.cta-band h2{font-size:var(--fs-h2)}
+.cta-band p{color:#ffe3d9;max-width:520px}
+/* Footer */
+footer{background:var(--forest-deep);color:#d7e8d8;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:34px;padding-top:56px;padding-bottom:40px}
+footer h4{color:#fff;font-family:"Fraunces",serif;font-size:1.1rem;margin-bottom:14px}
+footer a{display:block;padding:5px 0;color:#cfe3d2}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:18px;padding-bottom:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.88rem}
+.news-row{display:flex;gap:8px;margin-top:12px}
+.news-row input{flex:1;min-width:0;padding:11px 14px;border-radius:11px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:inherit}
+.news-row input::placeholder{color:#b9d6bf}
+/* Modal */
+.modal-back{position:fixed;inset:0;background:rgba(10,26,16,.66);backdrop-filter:blur(5px);z-index:180;display:none;align-items:center;justify-content:center;padding:16px}
+.modal-back.open{display:flex}
+.modal{background:var(--surface);border-radius:24px;max-width:920px;width:100%;max-height:92vh;overflow:auto;box-shadow:var(--shadow);animation:modalIn .4s var(--ease)}
+@keyframes modalIn{from{opacity:0;transform:translateY(26px) scale(.98)}}
+.modal-gallery{position:relative;background:linear-gradient(140deg,var(--forest),var(--coral-dark));aspect-ratio:16/8.6;overflow:hidden}
+.modal-gallery img.main{width:100%;height:100%;object-fit:cover}
+.gal-btn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;background:rgba(255,253,247,.94);display:grid;place-items:center;box-shadow:var(--shadow-sm);z-index:2;color:var(--forest-deep)}
+.gal-prev{left:14px}.gal-next{right:14px}
+.gal-count{position:absolute;bottom:14px;right:14px;background:rgba(10,30,18,.8);color:#fff;padding:4px 12px;border-radius:99px;font-size:.82rem;font-weight:700}
+.modal-close{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;background:rgba(255,253,247,.94);display:grid;place-items:center;z-index:3;color:var(--forest-deep);box-shadow:var(--shadow-sm)}
+.thumbs{display:flex;gap:10px;padding:14px 22px 0;overflow-x:auto;scrollbar-width:none}
+.thumbs::-webkit-scrollbar{display:none}
+.thumbs button{flex:0 0 92px;height:62px;border-radius:12px;overflow:hidden;border:3px solid transparent;padding:0;background:linear-gradient(140deg,var(--forest-mid),var(--coral-dark))}
+.thumbs button.on{border-color:var(--coral)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.modal-body{padding:24px}
+.modal-body h3{font-size:1.7rem;margin:4px 0}
+.spec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.spec-grid div{background:var(--forest-soft);border-radius:14px;padding:14px;text-align:center}
+.spec-grid strong{display:block;font-family:"Fraunces",serif;font-size:1.15rem;color:var(--forest)}
+html[data-theme="dark"] .spec-grid strong{color:#a9d8b4}
+.spec-grid span{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text-2)}
+/* Toasts */
+#toasts{position:fixed;bottom:96px;left:50%;transform:translateX(-50%);z-index:220;display:flex;flex-direction:column;gap:10px;align-items:center;width:min(430px,92vw)}
+.toast{background:var(--forest-deep);color:#fff;padding:14px 20px;border-radius:14px;box-shadow:var(--shadow);font-weight:700;display:flex;gap:10px;align-items:center;animation:toastIn .4s var(--ease);width:100%}
+.toast.coral{background:var(--coral)}
+.toast.out{opacity:0;transform:translateY(10px);transition:.35s}
+@keyframes toastIn{from{opacity:0;transform:translateY(16px) scale(.96)}}
+/* Radial quick action */
+.radial{position:fixed;right:20px;bottom:20px;z-index:150;width:62px;height:62px}
+.radial-main{width:62px;height:62px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;box-shadow:0 6px 0 var(--coral-dark),var(--shadow);transition:transform .35s var(--ease);position:relative;z-index:2}
+.radial.open .radial-main{transform:rotate(45deg)}
+.radial-item{position:absolute;right:5px;bottom:5px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:var(--shadow-sm);opacity:0;pointer-events:none;transition:.4s var(--ease);transform:translate(0,0) scale(.5)}
+.radial-item small{position:absolute;right:60px;background:var(--forest-deep);color:#fff;padding:4px 11px;border-radius:99px;font-size:.76rem;font-weight:800;white-space:nowrap}
+.radial.open .radial-item{opacity:1;pointer-events:auto}
+.radial.open .ri-call{transform:translate(-4px,-84px) scale(1);background:var(--forest)}
+.radial.open .ri-wa{transform:translate(-66px,-60px) scale(1);background:#1faa55;transition-delay:.05s}
+.radial.open .ri-visit{transform:translate(-88px,2px) scale(1);background:var(--gold);transition-delay:.1s}
+/* Cookie strip */
+#cookie{position:fixed;left:0;right:0;bottom:0;z-index:140;background:var(--forest-deep);color:#e9f2e4;transform:translateY(110%);transition:transform .5s var(--ease)}
+#cookie.show{transform:none}
+#cookie .wrap{display:flex;gap:16px;align-items:center;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+#cookie p{flex:1;min-width:240px;font-size:.9rem}
+#cookie a{text-decoration:underline;font-weight:700;color:#fff}
+/* Contact cards */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+.info-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;margin-bottom:16px;box-shadow:var(--shadow-sm);display:flex;gap:16px}
+.info-card .bento-icon{margin:0;flex:none}
+.info-card h3{font-size:1.12rem}
+.info-card p{color:var(--text-2);font-size:.93rem}
+.banner-photo{border-radius:var(--radius-lg);overflow:hidden;position:relative;min-height:230px;background:linear-gradient(150deg,var(--forest),var(--coral-dark));margin-bottom:8px}
+.banner-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner-photo div{position:absolute;left:0;right:0;bottom:0;padding:28px;background:linear-gradient(transparent,rgba(10,30,18,.9));color:#fff}
+.banner-photo h2{font-size:var(--fs-h2)}
+/* Responsive */
+@media(max-width:1024px){
+.prop-grid,.agent-grid{grid-template-columns:repeat(2,1fr)}
+.bento{grid-template-columns:repeat(2,1fr)}
+.foot-grid{grid-template-columns:1fr 1fr}
+.filter-grid{grid-template-columns:1fr 1fr}
+.searchbar{grid-template-columns:1fr 1fr}
+}
+@media(max-width:820px){
+nav.main{display:none}
+#burger{display:grid}
+.hero-grid{grid-template-columns:1fr;padding-top:22px}
+.hero-photo{aspect-ratio:16/10.5;border-radius:26px;max-height:340px}
+.glass-price{left:10px;bottom:14px}
+.glass-rating{right:10px;top:14px}
+.hero-proof{gap:16px}
+.calc-grid,.contact-grid{grid-template-columns:1fr}
+.spec-grid{grid-template-columns:repeat(2,1fr)}
+.mega{display:none}
+}
+@media(max-width:560px){
+.prop-grid,.agent-grid,.bento{grid-template-columns:1fr}
+.bento-big,.bento-wide{grid-column:span 1}
+.form-grid,.filter-grid,.searchbar{grid-template-columns:1fr}
+.foot-grid{grid-template-columns:1fr}
+.topbar .hide-sm{display:none}
+.hero-ctas .btn{flex:1}
+.saved-item{flex-wrap:wrap}
+.fan-card{margin:0 -34px}
+.logo{font-size:1.08rem}
+.search-expand.open{max-width:150px}
+.search-expand input{width:140px}
+}
+@media(max-height:660px) and (min-width:821px){
+.hero-grid{padding-top:16px;padding-bottom:34px}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.9rem);margin:8px 0 10px}
+.hero-sub{margin-bottom:16px}
+.hero-proof{margin-top:16px}
+.hero-photo{max-height:420px}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}
+.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="progress" aria-hidden="true"></div>
+<div id="skeleton" aria-hidden="true"><div class="sk sk-bar"></div><div class="sk sk-hero"></div><div class="sk-row"><div class="sk sk-card"></div><div class="sk sk-card"></div><div class="sk sk-card"></div></div></div>
+<header>
+<div class="topbar"><div class="wrap">
+<span><span class="demo-tag">Demo website — sample content</span> <span class="hide-sm">Mon–Sat, 9 AM – 8 PM</span></span>
+<span>Call or WhatsApp: <a href="tel:+923001234567">0300-1234567</a></span>
+</div></div>
+<div class="wrap navbar">
+<a class="logo" href="#home" aria-label="GreenKey Properties home">
+<span class="logo-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><circle cx="12" cy="14.5" r="2.2"/><path d="M12 16.7v2.3"/></svg></span>
+<span>GreenKey<small>Properties</small></span></a>
+<nav class="main" aria-label="Main navigation">
+<a href="#home" data-nav="home" class="active">Home</a>
+<span class="mega-wrap">
+<button class="mega-btn" id="megaBtn" aria-haspopup="true" aria-expanded="false">Properties ▾</button>
+<span class="mega" id="megaMenu" role="menu" aria-label="Property categories">
+<span class="mega-grid">
+<span><h4>By Type</h4>
+<a href="#properties" data-filter-type="House">Houses<span>Family homes with gardens</span></a>
+<a href="#properties" data-filter-type="Apartment">Apartments<span>City living, low upkeep</span></a>
+<a href="#properties" data-filter-type="Plot">Plots<span>Build your own home</span></a>
+<a href="#properties" data-filter-type="all">View All Properties<span>Every current listing</span></a></span>
+<span><h4>Popular Areas</h4>
+<a href="#properties" data-filter-area="DHA">DHA<span>Premium homes and plots</span></a>
+<a href="#properties" data-filter-area="Bahria Town">Bahria Town<span>Planned community living</span></a>
+<a href="#properties" data-filter-area="Gulberg">Gulberg<span>Central city addresses</span></a>
+<a href="#properties" data-filter-area="Johar Town">Johar Town<span>Great value family area</span></a></span>
+<a class="mega-feature" href="#properties"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=560&q=70&auto=format&fit=crop" alt="Modern luxury house exterior at dusk" loading="lazy" onerror="this.remove()"><div>Featured this week<span>1 Kanal designer home, DHA Phase 6</span></div></a>
+</span></span></span>
+<a href="#agents" data-nav="agents">Agents</a>
+<a href="#calculator" data-nav="calculator">Calculator</a>
+<a href="#about" data-nav="about">About</a>
+<a href="#contact" data-nav="contact">Contact</a>
+</nav>
+<div class="head-actions">
+<span class="search-expand" id="searchExpand"><input type="search" id="headSearch" placeholder="Search area or home…" aria-label="Search properties"></span>
+<button class="icon-btn" id="searchToggle" aria-label="Open search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>
+<button class="icon-btn" id="favHeader" aria-label="View saved favourites"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6 3.5 7 5.5 5 8 5c1.6 0 3.1.8 4 2.1C12.9 5.8 14.4 5 16 5c2.5 0 4.5 2 4.5 4.6 0 3.7-3.5 6.9-8.5 10.9Z"/></svg><span class="count" id="favCount" hidden>0</span></button>
+<button class="icon-btn" id="themeToggle" aria-label="Switch colour theme"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg></button>
+<button class="icon-btn" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+<div id="mobileMenu">
+<a href="#home">Home</a><a href="#properties">Properties</a><a href="#agents">Agents</a>
+<a href="#calculator">EMI Calculator</a><a href="#about">About</a><a href="#contact">Contact &amp; Book a Visit</a>
+<a href="tel:+923001234567">Call 0300-1234567</a>
+</div>
+</header>
+
+<main id="main">
+<!-- ============ HOME ============ -->
+<section class="page active" id="page-home">
+<div class="hero">
+<div class="hero-orb orb1"></div><div class="hero-orb orb2"></div>
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="kicker">Verified homes · Clear prices · Honest advice</p>
+<h1>Find a home your family will <em>love to live in</em></h1>
+<p class="hero-sub">Browse checked houses, apartments and plots with real photos and clear prices in Rs. Book a visit in one minute — no pressure, no hidden charges.</p>
+<div class="hero-ctas">
+<a class="btn btn-coral magnetic" href="#properties">Browse Properties
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn btn-ghost" href="#contact">Book a Visit</a>
+</div>
+<div class="hero-proof">
+<div><strong><span data-count="850">0</span>+</strong><span>Families settled</span></div>
+<div><strong><span data-count="14">0</span> yrs</strong><span>Local experience</span></div>
+<div><strong>4.9/5</strong><span>Client rating</span></div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="hero-ring"></div>
+<div class="hero-photo" id="heroPhoto"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000&q=75&auto=format&fit=crop" alt="Beautiful modern family house with a green lawn at golden hour" fetchpriority="high" onerror="this.remove()"></div>
+<div class="glass glass-price"><span>Featured home · DHA Phase 6</span><strong>Rs 4.85 Crore</strong><span>5 bed · 1 Kanal · Ready to move</span></div>
+<div class="glass glass-rating"><span class="stars" aria-hidden="true">★★★★★</span><strong>Trusted locally</strong><span>320+ verified reviews</span></div>
+</div>
+</div>
+</div>
+
+<div class="wrap">
+<form class="searchbar" id="heroSearch" aria-label="Quick property search">
+<div class="field"><label for="hsArea">Area or keyword</label><input id="hsArea" type="text" placeholder="Try DHA, Gulberg, garden…"></div>
+<div class="field"><label for="hsType">Property type</label><select id="hsType"><option value="all">All types</option><option>House</option><option>Apartment</option><option>Plot</option></select></div>
+<div class="field"><label for="hsBudget">Max budget</label><select id="hsBudget"><option value="0">Any budget</option><option value="10000000">Up to Rs 1 Crore</option><option value="20000000">Up to Rs 2 Crore</option><option value="35000000">Up to Rs 3.5 Crore</option><option value="999999999">Rs 3.5 Crore plus</option></select></div>
+<button class="btn btn-forest" type="submit">Search Homes</button>
+</form>
+</div>
+
+<div class="section"><div class="wrap">
+<div class="section-head reveal"><p class="kicker">Featured listings</p><h2>Homes people are viewing this week</h2><p>Every listing is visited and checked by our team before it appears here. Prices are sample prices for this demo.</p></div>
+<div class="prop-grid" id="featuredGrid"></div>
+<p style="text-align:center;margin-top:34px"><a class="btn btn-forest" href="#properties">See All Properties</a></p>
+</div></div>
+
+<div class="section" style="padding-top:0"><div class="wrap">
+<div class="section-head reveal"><p class="kicker">Why GreenKey</p><h2>Buying a home, made simple and safe</h2></div>
+<div class="bento">
+<div class="bento-cell bento-big reveal">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=72&auto=format&fit=crop" alt="Bright modern living room with large windows" loading="lazy" onerror="this.remove()">
+<div class="bento-cap"><h3>See the real home, not a promise</h3><p>Real photos, exact locations and a guided visit before you decide anything.</p></div>
+</div>
+<div class="bento-cell bento-forest reveal"><div class="bento-num"><span data-count="100">0</span>%</div><h3>Documents checked</h3><p>Ownership and society records verified before any booking.</p></div>
+<div class="bento-cell reveal"><div class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c73e1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7.5c0-1.4 2.2-2.5 5-2.5s5 1.1 5 2.5-2 2.3-5 2.8-5 1.4-5 2.9 2.2 2.8 5 2.8 5-1.4 5-2.8"/></svg></div><h3>Clear price, no surprises</h3><p>The price you see is the price we discuss. Transfer and tax costs explained upfront.</p></div>
+<div class="bento-cell bento-coral reveal"><div class="bento-num">1 min</div><h3>Book a visit</h3><p>Pick a home, choose a time, we confirm on WhatsApp.</p></div>
+<div class="bento-cell reveal"><div class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c73e1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Loan help included</h3><p>We prepare your bank file and compare monthly payments with you.</p></div>
+<div class="bento-cell bento-wide reveal"><h3>From first visit to keys in hand</h3><p>One dedicated agent stays with you through visits, negotiation, paperwork and transfer — so you always know the next step and never chase updates.</p><p style="margin-top:14px"><a class="btn btn-coral btn-sm" href="#agents">Meet Your Agents</a></p></div>
+<div class="bento-cell reveal"><div class="bento-num"><span data-count="320">0</span>+</div><h3>Verified reviews</h3><p>From buyers and sellers across the city.</p></div>
+</div>
+</div></div>
+
+<div class="section" style="padding-top:0"><div class="wrap">
+<div class="section-head reveal"><p class="kicker">Popular areas</p><h2>Where families are moving</h2><p>Drag or swipe to explore. Tap an area to see its homes.</p></div>
+<div class="rail" id="areaRail">
+<a class="area-card" href="#properties" data-filter-area="DHA"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=720&q=70&auto=format&fit=crop" alt="Luxury house with swimming pool in DHA" loading="lazy" onerror="this.remove()"><span class="area-cap"><h3>DHA</h3><span>Premium homes · from Rs 2.4 Crore</span></span></a>
+<a class="area-card" href="#properties" data-filter-area="Bahria Town"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=720&q=70&auto=format&fit=crop" alt="Elegant house exterior in Bahria Town" loading="lazy" onerror="this.remove()"><span class="area-cap"><h3>Bahria Town</h3><span>Planned living · from Rs 1.35 Crore</span></span></a>
+<a class="area-card" href="#properties" data-filter-area="Gulberg"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=720&q=70&auto=format&fit=crop" alt="Stylish apartment living room in Gulberg" loading="lazy" onerror="this.remove()"><span class="area-cap"><h3>Gulberg</h3><span>City apartments · from Rs 85 Lakh</span></span></a>
+<a class="area-card" href="#properties" data-filter-area="Johar Town"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=720&q=70&auto=format&fit=crop" alt="Family house with front garden in Johar Town" loading="lazy" onerror="this.remove()"><span class="area-cap"><h3>Johar Town</h3><span>Family value · from Rs 1.15 Crore</span></span></a>
+<a class="area-card" href="#properties" data-filter-area="Model Town"><img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?w=720&q=70&auto=format&fit=crop" alt="Classic house surrounded by trees in Model Town" loading="lazy" onerror="this.remove()"><span class="area-cap"><h3>Model Town</h3><span>Green streets · from Rs 1.9 Crore</span></span></a>
+</div>
+</div></div>
+
+<div class="section" style="padding-top:0"><div class="wrap">
+<div class="section-head reveal" style="text-align:center;margin-left:auto;margin-right:auto"><p class="kicker">Inside our homes</p><h2>Rooms that feel like yours already</h2><p>Hover or tap the photos to spread them out.</p></div>
+<div class="fan reveal">
+<div class="fan-card"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=520&q=70&auto=format&fit=crop" alt="Warm living room with sofa and plants" loading="lazy" onerror="this.remove()"><span>Living rooms</span></div>
+<div class="fan-card"><img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?w=520&q=70&auto=format&fit=crop" alt="Modern kitchen and dining area" loading="lazy" onerror="this.remove()"><span>Kitchens</span></div>
+<div class="fan-card"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=520&q=70&auto=format&fit=crop" alt="Cosy bedroom with natural light" loading="lazy" onerror="this.remove()"><span>Bedrooms</span></div>
+<div class="fan-card"><img src="https://images.unsplash.com/photo-1416331108676-a22ccb276e35?w=520&q=70&auto=format&fit=crop" alt="House garden and terrace in the evening" loading="lazy" onerror="this.remove()"><span>Gardens</span></div>
+</div>
+</div></div>
+
+<div class="section" style="padding-top:0"><div class="wrap">
+<div class="testi reveal">
+<p class="kicker" style="color:var(--coral-bright)">Client stories · sample reviews</p>
+<blockquote id="testiQuote"></blockquote>
+<div class="testi-person"><img id="testiImg" src="" alt="Portrait of a happy GreenKey client" loading="lazy" onerror="this.style.visibility='hidden'"><div><strong id="testiName"></strong><span id="testiMeta"></span></div></div>
+<div class="testi-dots" id="testiDots" role="tablist" aria-label="Choose a client story"></div>
+</div>
+</div></div>
+
+<div class="section" style="padding-top:0"><div class="wrap">
+<div class="section-head reveal"><p class="kicker">Common questions</p><h2>Before you book a visit</h2></div>
+<div id="faqHome"></div>
+<div class="cta-band reveal" style="margin-top:40px">
+<div><h2>Tell us your budget. We will shortlist homes for you.</h2><p>One short call, three honest options, zero pressure to buy.</p></div>
+<a class="btn btn-cream magnetic" href="https://wa.me/923001234567?text=Hello%20GreenKey%20Properties%2C%20please%20shortlist%20homes%20for%20my%20budget." target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div>
+</div></div>
+</section>
+
+<!-- ============ PROPERTIES ============ -->
+<section class="page" id="page-properties">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a><span aria-hidden="true">›</span><span aria-current="page">Properties</span></nav>
+<div class="section" style="padding-top:26px">
+<div class="section-head"><p class="kicker">All listings</p><h2>Homes, apartments and plots for sale &amp; rent</h2><p>Filter by type, budget and bedrooms. Tap any home for photos, details and visit booking. Sample listings for this demo.</p></div>
+<div class="filters" role="search">
+<div class="pill-row" id="typePills" role="tablist" aria-label="Filter by property type">
+<span class="pill-glide" aria-hidden="true"></span>
+<button class="pill on" data-type="all" role="tab" aria-selected="true">All</button>
+<button class="pill" data-type="House" role="tab" aria-selected="false">Houses</button>
+<button class="pill" data-type="Apartment" role="tab" aria-selected="false">Apartments</button>
+<button class="pill" data-type="Plot" role="tab" aria-selected="false">Plots</button>
+<button class="pill" data-type="Rent" role="tab" aria-selected="false">For Rent</button>
+<button class="pill" data-type="Favourites" role="tab" aria-selected="false">♥ Saved</button>
+</div>
+<div class="filter-grid">
+<div class="field"><label for="fSearch">Search area or keyword</label><input id="fSearch" type="search" placeholder="DHA, garden, corner…"></div>
+<div class="field"><label for="fPrice">Price range</label><select id="fPrice">
+<option value="0-9999999999">Any price</option>
+<option value="0-10000000">Up to Rs 1 Crore</option>
+<option value="10000000-20000000">Rs 1 – 2 Crore</option>
+<option value="20000000-35000000">Rs 2 – 3.5 Crore</option>
+<option value="35000000-9999999999">Above Rs 3.5 Crore</option>
+</select></div>
+<div class="field"><label for="fBeds">Bedrooms</label><select id="fBeds">
+<option value="0">Any bedrooms</option><option value="2">2 or more</option><option value="3">3 or more</option><option value="4">4 or more</option><option value="5">5 or more</option>
+</select></div>
+<div class="field"><label for="fSort">Sort by</label><select id="fSort">
+<option value="featured">Featured first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="beds">Most bedrooms</option>
+</select></div>
+</div>
+</div>
+<div class="results-line"><strong id="resultsCount">Showing all properties</strong>
+<button class="btn btn-ghost btn-sm" id="resetFilters">Reset Filters</button></div>
+<div class="prop-grid" id="propGrid"></div>
+<div class="empty" id="propEmpty">
+<h3>No homes match that search</h3>
+<p>Try a wider budget or a different area — new verified homes are added every week.</p>
+<button class="btn btn-coral" id="emptyReset">Show All Properties</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ AGENTS ============ -->
+<section class="page" id="page-agents">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a><span aria-hidden="true">›</span><span aria-current="page">Agents</span></nav>
+<div class="section" style="padding-top:26px">
+<div class="banner-photo"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=1200&q=70&auto=format&fit=crop" alt="Professional property consultant in a suit" loading="lazy" onerror="this.remove()"><div><h2>Meet the people who will open doors for you</h2><p>Local specialists for every area. Sample team for this demo.</p></div></div>
+<div class="agent-grid" id="agentGrid" style="margin-top:30px"></div>
+<div class="cta-band" style="margin-top:44px">
+<div><h2>Not sure which area fits your family?</h2><p>Talk to an agent for ten minutes. We will compare schools, commute and prices honestly.</p></div>
+<a class="btn btn-cream" href="tel:+923001234567">Call 0300-1234567</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ CALCULATOR ============ -->
+<section class="page" id="page-calculator">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a><span aria-hidden="true">›</span><span aria-current="page">EMI Calculator</span></nav>
+<div class="section" style="padding-top:26px">
+<div class="section-head"><p class="kicker">Monthly payment calculator</p><h2>What will this home cost you each month?</h2><p>Move the sliders to match your budget. This is an estimate only — your bank confirms the final rate and payment.</p></div>
+<div class="calc-grid">
+<div class="calc-card">
+<div class="calc-row"><div class="calc-head"><label for="cPrice">Home price</label><output id="oPrice"></output></div>
+<input type="range" id="cPrice" min="3000000" max="80000000" step="500000" value="18500000"></div>
+<div class="calc-row"><div class="calc-head"><label for="cDown">Down payment</label><output id="oDown"></output></div>
+<input type="range" id="cDown" min="10" max="70" step="5" value="30"></div>
+<div class="calc-row"><div class="calc-head"><label for="cYears">Loan period</label><output id="oYears"></output></div>
+<input type="range" id="cYears" min="3" max="25" step="1" value="15"></div>
+<div class="calc-row" style="margin-bottom:6px"><div class="calc-head"><label for="cRate">Interest rate (per year)</label><output id="oRate"></output></div>
+<input type="range" id="cRate" min="5" max="24" step="0.5" value="14"></div>
+<p style="color:var(--text-2);font-size:.88rem">Tip: a bigger down payment or a shorter period can save you lakhs in interest over the life of the loan.</p>
+</div>
+<div class="calc-result" aria-live="polite">
+<p style="font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem">Estimated monthly payment</p>
+<div class="monthly" id="rMonthly">Rs 0</div>
+<p id="rSummary"></p>
+<div class="legend-bar" aria-hidden="true"><i id="barPrincipal" style="background:#7fc98f"></i><i id="barInterest" style="background:#ff8a66"></i></div>
+<div class="legend">
+<div><span><i style="background:#7fc98f"></i>Loan amount</span><strong id="rLoan"></strong></div>
+<div><span><i style="background:#ff8a66"></i>Total interest</span><strong id="rInterest"></strong></div>
+<div><span><i style="background:#f3ead6"></i>Down payment</span><strong id="rDown"></strong></div>
+</div>
+<a class="btn btn-coral" id="calcWhats" href="https://wa.me/923001234567" target="_blank" rel="noopener" style="position:relative;z-index:1;width:100%">Send This Estimate on WhatsApp</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="page" id="page-about">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a><span aria-hidden="true">›</span><span aria-current="page">About</span></nav>
+<div class="section" style="padding-top:26px">
+<div class="banner-photo"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200&q=70&auto=format&fit=crop" alt="Row of welcoming family houses on a quiet street" loading="lazy" onerror="this.remove()"><div><h2>A local team that treats your money like its own</h2><p>Sample story for this demo website.</p></div></div>
+<div class="bento" style="margin-top:30px">
+<div class="bento-cell bento-wide reveal"><h3>How we started</h3><p>GreenKey Properties began with one simple frustration: families were buying homes from blurry photos and unclear prices. We built the agency we wished existed — every home visited, every document checked, every cost explained before booking.</p></div>
+<div class="bento-cell bento-forest reveal"><div class="bento-num"><span data-count="850">0</span>+</div><h3>Families settled</h3><p>Across DHA, Bahria Town, Gulberg and beyond.</p></div>
+<div class="bento-cell reveal"><div class="bento-num"><span data-count="14">0</span> yrs</div><h3>In the same neighbourhoods</h3><p>We know which streets flood, which schools fill fast, and which plots are truly clear.</p></div>
+<div class="bento-cell reveal"><h3>Our promise</h3><p>If a document is not clear, we tell you before you pay — even if it costs us the sale.</p></div>
+<div class="bento-cell bento-coral reveal"><h3>One agent, start to finish</h3><p>No hand-offs, no chasing. Your agent answers on WhatsApp the same day.</p></div>
+<div class="bento-cell bento-wide reveal"><h3>Selling your home?</h3><p>Free valuation visit, professional photos and a price based on real recent sales in your street — not guesswork.</p><p style="margin-top:14px"><a class="btn btn-forest btn-sm" href="#contact">Request a Free Valuation</a></p></div>
+</div>
+<div class="section-head reveal" style="margin-top:52px"><p class="kicker">Questions</p><h2>Everything buyers ask us</h2></div>
+<div id="faqAbout"></div>
+</div>
+</div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="page" id="page-contact">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a><span aria-hidden="true">›</span><span aria-current="page">Contact &amp; Book a Visit</span></nav>
+<div class="section" style="padding-top:26px">
+<div class="section-head"><p class="kicker">Book a visit</p><h2>See it with your own eyes</h2><p>Choose a home and a time that suits your family. We confirm on WhatsApp within working hours.</p></div>
+<div class="contact-grid">
+<div>
+<div class="info-card"><span class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c73e1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+<div><h3>Visit our office</h3><p>12 Main Boulevard, Gulberg III, Lahore<br>Mon–Sat, 9 AM – 8 PM (sample address)</p></div></div>
+<div class="info-card"><span class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c73e1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+<div><h3>Call or WhatsApp</h3><p><a href="tel:+923001234567" style="font-weight:800;color:var(--forest)">0300-1234567</a><br>Fastest reply on WhatsApp.</p></div></div>
+<div class="info-card"><span class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c73e1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+<div><h3>Email us</h3><p><a href="mailto:hello@greenkeyproperties.example" style="font-weight:800;color:var(--forest)">hello@greenkeyproperties.example</a><br>We reply within one working day.</p></div></div>
+<h3 class="serif" style="font-size:1.35rem;margin:26px 0 14px">Your saved visits</h3>
+<div id="savedVisits"></div>
+<div class="empty" id="visitsEmpty"><h3>No visits booked yet</h3><p>Book a visit using the form and it will appear here on this device.</p></div>
+<h3 class="serif" style="font-size:1.35rem;margin:26px 0 14px">Your saved homes</h3>
+<div id="savedFavs"></div>
+<div class="empty" id="favsEmpty"><h3>No saved homes yet</h3><p>Tap the heart on any property to keep it here for later.</p><a class="btn btn-coral btn-sm" href="#properties">Browse Properties</a></div>
+</div>
+<div class="calc-card">
+<h3 class="serif" style="font-size:1.5rem;margin-bottom:6px">Book a property visit</h3>
+<p style="color:var(--text-2);margin-bottom:22px">Free of charge. No obligation to buy.</p>
+<form id="visitForm" novalidate>
+<div class="form-grid">
+<div class="field"><label for="vName">Your name</label><input id="vName" type="text" autocomplete="name" placeholder="e.g. Ahmed Raza"><span class="err">Please enter your name.</span></div>
+<div class="field"><label for="vPhone">Mobile / WhatsApp number</label><input id="vPhone" type="tel" autocomplete="tel" placeholder="03XX-XXXXXXX"><span class="err">Enter a valid mobile number, e.g. 0300-1234567.</span></div>
+<div class="field full"><label for="vProperty">Which property?</label><select id="vProperty"></select><span class="err">Please choose a property.</span></div>
+<div class="field"><label for="vDate">Preferred date</label><input id="vDate" type="date"><span class="err">Choose a date from today onwards.</span></div>
+<div class="field"><label for="vTime">Preferred time</label><select id="vTime"><option value="">Select a time</option><option>10:00 AM</option><option>12:00 PM</option><option>2:00 PM</option><option>4:00 PM</option><option>6:00 PM</option></select><span class="err">Please select a time.</span></div>
+<div class="field full"><label for="vNote">Anything we should know? (optional)</label><textarea id="vNote" rows="3" placeholder="Budget, loan needed, family size…"></textarea></div>
+<div class="hp" aria-hidden="true"><label>Leave this field empty<input type="text" id="vHoney" tabindex="-1" autocomplete="off"></label></div>
+<label class="check full"><input type="checkbox" id="vConsent"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>I agree to be contacted about this visit by phone or WhatsApp.</span></label>
+<div class="field full" id="consentErr" style="display:none"><span class="err" style="display:block">Please tick the consent box so we can contact you.</span></div>
+<button class="btn btn-coral full" type="submit" id="visitSubmit" style="width:100%">Confirm Visit Booking</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap foot-grid">
+<div>
+<a class="logo" href="#home" style="color:#fff"><span class="logo-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><circle cx="12" cy="14.5" r="2.2"/><path d="M12 16.7v2.3"/></svg></span><span>GreenKey<small>Properties</small></span></a>
+<p style="margin-top:16px;max-width:300px">Verified homes, clear prices and honest advice for families buying, selling and renting.</p>
+<p style="margin-top:12px;font-weight:700;color:#fff">Demo website — sample content</p>
+</div>
+<div><h4>Explore</h4>
+<a href="#home">Home</a><a href="#properties">Properties</a><a href="#agents">Our Agents</a>
+<a href="#calculator">EMI Calculator</a><a href="#about">About Us</a><a href="#contact">Book a Visit</a></div>
+<div><h4>Property Types</h4>
+<a href="#properties" data-filter-type="House">Houses for Sale</a>
+<a href="#properties" data-filter-type="Apartment">Apartments for Sale</a>
+<a href="#properties" data-filter-type="Plot">Plots for Sale</a>
+<a href="#properties" data-filter-type="Rent">Homes for Rent</a>
+<a href="#properties" data-filter-type="Favourites">Your Saved Homes</a></div>
+<div><h4>New homes, first</h4>
+<p>One short email a week with newly verified listings. No spam.</p>
+<form class="news-row" id="newsForm" novalidate>
+<input type="email" id="newsEmail" placeholder="Your email address" aria-label="Email address for new listings">
+<button class="btn btn-coral btn-sm" type="submit">Join</button>
+</form>
+<p style="margin-top:16px">12 Main Boulevard, Gulberg III, Lahore<br><a href="tel:+923001234567" style="display:inline;padding:0;font-weight:800;color:#fff">0300-1234567</a></p>
+</div>
+</div>
+<div class="wrap foot-bottom">
+<span>© <span id="year"></span> GreenKey Properties (sample agency). All listings are demo content.</span>
+<span><a href="privacy.html" style="display:inline;padding:0">Privacy Policy</a> · <a href="terms.html" style="display:inline;padding:0">Terms of Use</a></span>
+<span>Demo website by Muhammad Ali — Web Developer</span>
+</div>
+</footer>
+
+<!-- Property detail modal -->
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<div class="modal">
+<div class="modal-gallery" id="modalGallery">
+<img class="main" id="modalImg" src="" alt="">
+<button class="gal-btn gal-prev" id="galPrev" aria-label="Previous photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 5.5-6 6.5 6 6.5"/></svg></button>
+<button class="gal-btn gal-next" id="galNext" aria-label="Next photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 5.5 6 6.5-6 6.5"/></svg></button>
+<span class="gal-count" id="galCount"></span>
+<button class="modal-close" id="modalClose" aria-label="Close property details"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</div>
+<div class="thumbs" id="modalThumbs"></div>
+<div class="modal-body">
+<p class="kicker" id="modalTag"></p>
+<h3 id="modalTitle"></h3>
+<p class="prop-loc" id="modalLoc"></p>
+<p class="prop-price" id="modalPrice" style="margin-top:10px"></p>
+<div class="spec-grid" id="modalSpecs"></div>
+<p id="modalDesc" style="color:var(--text-2)"></p>
+<p id="modalAgent" style="margin-top:16px;font-weight:700"></p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
+<button class="btn btn-coral" id="modalBook" style="flex:1;min-width:180px">Book a Visit</button>
+<a class="btn btn-forest" id="modalWhats" href="https://wa.me/923001234567" target="_blank" rel="noopener" style="flex:1;min-width:180px">Ask on WhatsApp</a>
+<button class="btn btn-ghost" id="modalEmi">Monthly Payment</button>
+</div>
+</div>
+</div>
+</div>
+
+<div id="toasts" aria-live="polite"></div>
+
+<div class="radial" id="radial">
+<a class="radial-item ri-call" href="tel:+923001234567" aria-label="Call GreenKey Properties"><small>Call us</small><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></a>
+<a class="radial-item ri-wa" href="https://wa.me/923001234567?text=Hello%20GreenKey%20Properties%2C%20I%20want%20details%20about%20a%20property." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><small>WhatsApp</small><svg width="23" height="23" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+<a class="radial-item ri-visit" href="#contact" aria-label="Book a property visit"><small>Book a Visit</small><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></a>
+<button class="radial-main" id="radialMain" aria-label="Quick contact options" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+</div>
+
+<div id="cookie" role="region" aria-label="Cookie notice">
+<div class="wrap">
+<p>We use a few cookies to remember your saved homes and theme choice. Read our <a href="privacy.html">Privacy Policy</a>.</p>
+<button class="btn btn-coral btn-sm" id="cookieOk">Accept</button>
+<button class="btn btn-ghost btn-sm" id="cookieNo" style="border-color:#b9d6bf;color:#e9f2e4">Decline</button>
+</div>
+</div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const U=(id,w)=>"https://images.unsplash.com/photo-"+id+"?w="+(w||800)+"&q=72&auto=format&fit=crop";
+const INTERIORS=["1600607687939-ce8a6c25118c","1600566753086-00f18fb6b3ea","1600210492486-724fe5c67fb0","1554995207-c18c203602cb","1560448204-e02f11c3d0e2","1493809842364-78817add7ffb","1484154218962-a197022b5858","1502672260266-1c1ef2d93688"];
+const AGENTS=[
+{name:"Bilal Ahmed",role:"Senior Property Consultant",area:"DHA & Bahria Town",img:"1560250097-0b93528c311a",sales:214,years:11,rating:"4.9",bio:"Bilal has sold homes in DHA for over a decade and knows every phase, street and society rule by heart."},
+{name:"Fatima Noor",role:"Family Homes Specialist",area:"Gulberg & Model Town",img:"1573496359142-b8d87734a5a2",sales:168,years:8,rating:"5.0",bio:"Fatima helps growing families compare schools, parks and commute times before they fall in love with a house."},
+{name:"Usman Tariq",role:"Plots & Investment Advisor",area:"Bahria Town & Johar Town",img:"1507003211169-0a1dd7228f2d",sales:192,years:9,rating:"4.8",bio:"Usman tracks plot prices street by street and will tell you plainly when a deal is not worth your money."},
+{name:"Ayesha Khan",role:"Apartments Consultant",area:"Gulberg & Cantt",img:"1580489944761-15a19d654956",sales:141,years:6,rating:"4.9",bio:"Ayesha specialises in secure apartment living for professionals and small families near the city centre."},
+{name:"Hassan Raza",role:"Rentals Manager",area:"All areas",img:"1472099645785-5658abf4ff4e",sales:260,years:7,rating:"4.8",bio:"Hassan matches tenants with verified landlords and handles the agreement so moving day stays stress-free."},
+{name:"Mahnoor Aslam",role:"First-Time Buyer Guide",area:"Johar Town & Valencia",img:"1438761681033-6461ffad8d80",sales:119,years:5,rating:"5.0",bio:"Mahnoor walks first-time buyers through loans, taxes and transfer step by step, in simple words."}];
+const PROPS=[
+{id:1,title:"Designer 1 Kanal Home with Pool",area:"DHA Phase 6",type:"House",deal:"Sale",price:48500000,beds:5,baths:6,size:"1 Kanal",img:"1600596542815-ffad4c1539a9",agent:0,featured:true,desc:"A sun-filled designer home on a quiet street: double-height lounge, imported kitchen, private pool and a mature garden. Five ensuite bedrooms, a basement cinema room and full solar backup. Documents verified and ready for transfer."},
+{id:2,title:"Modern Family House near Park",area:"Bahria Town",type:"House",deal:"Sale",price:27500000,beds:4,baths:5,size:"10 Marla",img:"1512917774080-9991f1c4c750",agent:2,featured:true,desc:"Facing a green park in a fully developed block. Open-plan living, servant quarter, wide car porch and a rooftop terrace. Ideal for a family that wants community living with schools and markets minutes away."},
+{id:3,title:"Bright 3-Bed Apartment, City View",area:"Gulberg",type:"Apartment",deal:"Sale",price:14500000,beds:3,baths:3,size:"1,650 sq ft",img:"1522708323590-d24dbb6b0267",agent:3,featured:true,desc:"Corner apartment with wraparound windows, a modern kitchen and dedicated basement parking. 24/7 security, lift backup generator and a residents gym. Walk to Main Boulevard cafes and offices."},
+{id:4,title:"Classic Brick Home with Big Garden",area:"Model Town",type:"House",deal:"Sale",price:32000000,beds:4,baths:4,size:"1 Kanal",img:"1449844908441-8829872d2607",agent:1,desc:"Old Model Town charm with a renovated interior: high ceilings, a wood-panelled study and a garden made for winter afternoons. Two minutes from Model Town Park and top schools."},
+{id:5,title:"Value 5 Marla Home, Ready to Move",area:"Johar Town",type:"House",deal:"Sale",price:13500000,beds:3,baths:3,size:"5 Marla",img:"1570129477492-45c003edd2be",agent:5,featured:true,desc:"A smart first home: three bedrooms, a practical kitchen and a small front garden for morning tea. Fresh paint, new fittings and clear documents. Loan file can be prepared by our team."},
+{id:6,title:"Luxury Penthouse with Terrace",area:"Gulberg",type:"Apartment",deal:"Sale",price:39000000,beds:4,baths:5,size:"3,400 sq ft",img:"1560448204-e02f11c3d0e2",agent:3,desc:"Top-floor living with a private terrace over the city. Double lounge, home office, smart lighting and two parking bays. For buyers who want a house-sized home without the upkeep."},
+{id:7,title:"Corner Plot on Main Boulevard",area:"DHA Phase 9",type:"Plot",deal:"Sale",price:21000000,beds:0,baths:0,size:"10 Marla",img:"1605146769289-440113cc3d00",agent:2,desc:"Corner plot with extra green belt on the side, on a developed boulevard with utilities connected. Possession available. A strong choice to build now or hold as prices rise."},
+{id:8,title:"Elegant Home with Courtyard",area:"Bahria Town",type:"House",deal:"Sale",price:29800000,beds:5,baths:5,size:"10 Marla",img:"1564013799919-ab600027ffc6",agent:0,desc:"A calm courtyard sits at the heart of this home, bringing light into every room. Five bedrooms, a family TV lounge and a finished basement for guests or a home office."},
+{id:9,title:"Cosy 2-Bed Apartment for Rent",area:"Johar Town",type:"Apartment",deal:"Rent",price:65000,beds:2,baths:2,size:"950 sq ft",img:"1493809842364-78817add7ffb",agent:4,desc:"Furnished two-bedroom apartment near Emporium Mall, ideal for a small family or professionals. Rent includes maintenance. One month security, verified landlord, quick move-in."},
+{id:10,title:"Spacious House for Rent with Lawn",area:"DHA Phase 5",type:"House",deal:"Rent",price:220000,beds:4,baths:5,size:"1 Kanal",img:"1568605114967-8130f3a36994",agent:4,desc:"A generous family house with a front lawn, four ensuite bedrooms and a separate drawing room for guests. Quiet street, near schools and the DHA market."},
+{id:11,title:"Residential Plot near Lake City Gate",area:"Lake City",type:"Plot",deal:"Sale",price:9800000,beds:0,baths:0,size:"5 Marla",img:"1580587771525-78b9dba3b914",agent:2,desc:"An affordable entry into a growing society: level plot, carpeted street, parks and a school already open nearby. Ballot and possession papers verified by our team."},
+{id:12,title:"Contemporary Home, Smart Features",area:"DHA Phase 7",type:"House",deal:"Sale",price:41500000,beds:5,baths:6,size:"1 Kanal",img:"1613490493576-7fde63acd811",agent:1,desc:"Clean modern lines, smart home controls, a chef kitchen and a glass-walled lounge opening to the garden. Built by a known contractor with a full material record available."}];
+function fmtRs(n){
+if(n>=10000000){const v=n/10000000;return "Rs "+(Number.isInteger(v)?v:v.toFixed(2).replace(/0$/,""))+" Crore";}
+if(n>=100000){const v=n/100000;return "Rs "+(Number.isInteger(v)?v:v.toFixed(1))+" Lakh";}
+return "Rs "+n.toLocaleString("en-PK");}
+const fmtFull=n=>"Rs "+Math.round(n).toLocaleString("en-PK");
+/* ---------- Toasts ---------- */
+function toast(msg,coral){
+const t=document.createElement("div");t.className="toast"+(coral?" coral":"");
+t.innerHTML='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span></span>';
+t.querySelector("span").textContent=msg;$("#toasts").appendChild(t);
+setTimeout(()=>{t.classList.add("out");setTimeout(()=>t.remove(),380);},3600);}
+/* ---------- Theme ---------- */
+const savedTheme=localStorage.getItem("gk-theme");
+if(savedTheme)document.documentElement.dataset.theme=savedTheme;
+$("#themeToggle").addEventListener("click",e=>{
+const next=document.documentElement.dataset.theme==="dark"?"light":"dark";
+document.documentElement.dataset.theme=next;localStorage.setItem("gk-theme",next);
+const b=e.currentTarget;b.classList.remove("squash");void b.offsetWidth;b.classList.add("squash");
+toast(next==="dark"?"Dark mode on. Easy on the eyes.":"Light mode on.");});
+/* ---------- Router ---------- */
+const PAGES=["home","properties","agents","calculator","about","contact"];
+function route(){
+let page=(location.hash||"#home").slice(1).split("?")[0];
+if(!PAGES.includes(page))page="home";
+$$(".page").forEach(p=>p.classList.toggle("active",p.id==="page-"+page));
+$$("[data-nav]").forEach(a=>a.classList.toggle("active",a.dataset.nav===page));
+$("#mobileMenu").classList.remove("open");$("#burger").setAttribute("aria-expanded","false");
+closeMega();window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});
+requestAnimationFrame(()=>{observeReveals();moveGlide();});}
+addEventListener("hashchange",route);
+/* ---------- Mega menu ---------- */
+const mega=$("#megaMenu"),megaBtn=$("#megaBtn");
+function closeMega(){mega.classList.remove("open");megaBtn.setAttribute("aria-expanded","false");}
+megaBtn.addEventListener("click",e=>{e.stopPropagation();const open=mega.classList.toggle("open");megaBtn.setAttribute("aria-expanded",open);});
+document.addEventListener("click",e=>{if(!mega.contains(e.target))closeMega();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeMega();closeModal();$("#radial").classList.remove("open");}});
+mega.addEventListener("click",e=>{if(e.target.closest("a"))closeMega();});
+$("#burger").addEventListener("click",e=>{const m=$("#mobileMenu");const open=m.classList.toggle("open");e.currentTarget.setAttribute("aria-expanded",open);});
+/* ---------- Header search expand ---------- */
+$("#searchToggle").addEventListener("click",()=>{
+const box=$("#searchExpand");const open=box.classList.toggle("open");
+if(open)$("#headSearch").focus();});
+$("#headSearch").addEventListener("keydown",e=>{
+if(e.key==="Enter"){state.search=e.target.value.trim();$("#fSearch").value=state.search;renderProps();
+location.hash="#properties";if(location.hash==="#properties")route();}});
+/* ---------- Favourites ---------- */
+let favs=new Set(JSON.parse(localStorage.getItem("gk-favs")||"[]"));
+function saveFavs(){localStorage.setItem("gk-favs",JSON.stringify([...favs]));updateFavBadge();renderSavedFavs();}
+function updateFavBadge(){const c=$("#favCount");c.textContent=favs.size;c.hidden=favs.size===0;}
+function toggleFav(id,btn){
+if(favs.has(id)){favs.delete(id);toast("Removed from your saved homes.");}
+else{favs.add(id);toast("Saved. Find it under Saved homes.");}
+if(btn){btn.classList.toggle("on",favs.has(id));btn.setAttribute("aria-pressed",favs.has(id));
+btn.classList.remove("pop");void btn.offsetWidth;btn.classList.add("pop");}
+$$(`.fav-btn[data-fav="${id}"]`).forEach(b=>{b.classList.toggle("on",favs.has(id));b.setAttribute("aria-pressed",favs.has(id));});
+saveFavs();if(state.type==="Favourites")renderProps();}
+$("#favHeader").addEventListener("click",()=>{setType("Favourites");location.hash="#properties";if(location.hash==="#properties")route();});
+/* ---------- Property cards ---------- */
+const heartSVG='<svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6 3.5 7 5.5 5 8 5c1.6 0 3.1.8 4 2.1C12.9 5.8 14.4 5 16 5c2.5 0 4.5 2 4.5 4.6 0 3.7-3.5 6.9-8.5 10.9Z"/></svg>';
+const pinSVG='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c73e1d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>';
+function specHTML(p){
+if(p.type==="Plot")return `<span>${p.size} plot</span><span>Possession ready</span><span>Documents verified</span>`;
+return `<span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg>${p.beds} Beds</span>
+<span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2ZM6 12V6a2 2 0 0 1 4 0"/></svg>${p.baths} Baths</span>
+<span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>${p.size}</span>`;}
+function cardHTML(p){
+const rent=p.deal==="Rent";
+return `<article class="prop-card tilt reveal">
+<div class="prop-media">
+<img src="${U(p.img,760)}" alt="${p.title} in ${p.area}" loading="lazy" onerror="this.remove()">
+<span class="prop-tag${rent?" rent":""}">${rent?"For Rent":"For Sale"} · ${p.type}</span>
+<button class="fav-btn${favs.has(p.id)?" on":""}" data-fav="${p.id}" aria-pressed="${favs.has(p.id)}" aria-label="Save ${p.title} to favourites">${heartSVG}</button>
+</div>
+<div class="prop-body">
+<p class="prop-price">${fmtRs(p.price)}${rent?' <small>/ month</small>':""}</p>
+<h3>${p.title}</h3>
+<p class="prop-loc">${pinSVG}${p.area}, Lahore</p>
+<div class="prop-specs">${specHTML(p)}</div>
+<div class="prop-actions">
+<button class="btn btn-forest btn-sm" data-view="${p.id}">View Details</button>
+<button class="btn btn-coral btn-sm" data-book="${p.id}">Book Visit</button>
+</div></div></article>`;}
+function bindCards(scope){
+scope.querySelectorAll("[data-fav]").forEach(b=>b.addEventListener("click",()=>toggleFav(+b.dataset.fav,b)));
+scope.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>openModal(+b.dataset.view)));
+scope.querySelectorAll("[data-book]").forEach(b=>b.addEventListener("click",()=>bookVisit(+b.dataset.book)));
+attachTilt(scope);}
+$("#featuredGrid").innerHTML=PROPS.filter(p=>p.featured).slice(0,3).map(cardHTML).join("");
+bindCards($("#featuredGrid"));
+/* ---------- Filters ---------- */
+const state={type:"all",search:"",min:0,max:9999999999,beds:0,sort:"featured"};
+function filtered(){
+let list=PROPS.filter(p=>{
+if(state.type==="Favourites"&&!favs.has(p.id))return false;
+if(state.type==="Rent"&&p.deal!=="Rent")return false;
+if(["House","Apartment","Plot"].includes(state.type)&&p.type!==state.type)return false;
+if(p.deal==="Sale"&&(p.price<state.min||p.price>state.max))return false;
+if(p.beds<state.beds)return false;
+if(state.search){const q=state.search.toLowerCase();
+if(!(p.title+" "+p.area+" "+p.type+" "+p.desc).toLowerCase().includes(q))return false;}
+return true;});
+if(state.sort==="low")list.sort((a,b)=>a.price-b.price);
+if(state.sort==="high")list.sort((a,b)=>b.price-a.price);
+if(state.sort==="beds")list.sort((a,b)=>b.beds-a.beds);
+if(state.sort==="featured")list.sort((a,b)=>(b.featured?1:0)-(a.featured?1:0));
+return list;}
+function renderProps(){
+const list=filtered(),grid=$("#propGrid");
+grid.innerHTML=list.map(cardHTML).join("");bindCards(grid);
+$("#propEmpty").classList.toggle("show",list.length===0);
+$("#resultsCount").textContent=list.length===PROPS.length?"Showing all "+list.length+" properties":
+"Showing "+list.length+" of "+PROPS.length+" properties";
+observeReveals();}
+function moveGlide(){
+const row=$("#typePills"),on=row.querySelector(".pill.on"),glide=row.querySelector(".pill-glide");
+if(!on||!glide)return;glide.style.left=on.offsetLeft+"px";glide.style.width=on.offsetWidth+"px";}
+function setType(t){state.type=t;
+$$("#typePills .pill").forEach(p=>{const on=p.dataset.type===t;p.classList.toggle("on",on);p.setAttribute("aria-selected",on);});
+moveGlide();renderProps();}
+$$("#typePills .pill").forEach(p=>p.addEventListener("click",()=>setType(p.dataset.type)));
+$("#fSearch").addEventListener("input",e=>{state.search=e.target.value.trim();renderProps();});
+$("#fPrice").addEventListener("change",e=>{const[a,b]=e.target.value.split("-").map(Number);state.min=a;state.max=b;renderProps();});
+$("#fBeds").addEventListener("change",e=>{state.beds=+e.target.value;renderProps();});
+$("#fSort").addEventListener("change",e=>{state.sort=e.target.value;renderProps();});
+function resetFilters(){state.search="";state.min=0;state.max=9999999999;state.beds=0;state.sort="featured";
+$("#fSearch").value="";$("#fPrice").value="0-9999999999";$("#fBeds").value="0";$("#fSort").value="featured";setType("all");}
+$("#resetFilters").addEventListener("click",()=>{resetFilters();toast("Filters cleared. Showing every property.");});
+$("#emptyReset").addEventListener("click",resetFilters);
+document.addEventListener("click",e=>{
+const t=e.target.closest("[data-filter-type]"),a=e.target.closest("[data-filter-area]");
+if(t)setType(t.dataset.filterType);
+if(a){state.search=a.dataset.filterArea;$("#fSearch").value=state.search;setType("all");}});
+$("#heroSearch").addEventListener("submit",e=>{e.preventDefault();
+state.search=$("#hsArea").value.trim();$("#fSearch").value=state.search;
+const budget=+$("#hsBudget").value;
+if(budget>0&&budget<999999999){state.min=0;state.max=budget;}else{state.min=0;state.max=9999999999;}
+setType($("#hsType").value);location.hash="#properties";if(location.hash==="#properties")route();
+toast("Here are the homes matching your search.");});
+addEventListener("resize",moveGlide);
+/* ---------- Modal gallery ---------- */
+let modalProp=null,galIdx=0,galPhotos=[];
+function openModal(id){
+modalProp=PROPS.find(p=>p.id===id);if(!modalProp)return;
+const p=modalProp;
+galPhotos=[p.img,INTERIORS[p.id%INTERIORS.length],INTERIORS[(p.id+3)%INTERIORS.length],INTERIORS[(p.id+5)%INTERIORS.length]];
+galIdx=0;
+$("#modalTag").textContent=(p.deal==="Rent"?"For Rent":"For Sale")+" · "+p.type+" · Sample listing";
+$("#modalTitle").textContent=p.title;
+$("#modalLoc").innerHTML=pinSVG+"<span>"+p.area+", Lahore</span>";
+$("#modalPrice").innerHTML=fmtRs(p.price)+(p.deal==="Rent"?' <small>/ month</small>':"")+' <small>('+fmtFull(p.price)+")</small>";
+$("#modalDesc").textContent=p.desc;
+const ag=AGENTS[p.agent];
+$("#modalAgent").textContent="Listed by "+ag.name+" · "+ag.role+" · "+ag.area;
+$("#modalSpecs").innerHTML=p.type==="Plot"
+?`<div><strong>${p.size}</strong><span>Plot size</span></div><div><strong>Ready</strong><span>Possession</span></div><div><strong>Clear</strong><span>Documents</span></div><div><strong>${p.area.split(" ")[0]}</strong><span>Area</span></div>`
+:`<div><strong>${p.beds}</strong><span>Bedrooms</span></div><div><strong>${p.baths}</strong><span>Bathrooms</span></div><div><strong>${p.size}</strong><span>Size</span></div><div><strong>${p.area.split(" ")[0]}</strong><span>Area</span></div>`;
+$("#modalWhats").href="https://wa.me/923001234567?text="+encodeURIComponent("Hello GreenKey Properties, I want details about: "+p.title+" ("+p.area+") — "+fmtRs(p.price));
+$("#modalThumbs").innerHTML=galPhotos.map((ph,i)=>
+`<button data-thumb="${i}" class="${i===0?"on":""}" aria-label="Show photo ${i+1}"><img src="${U(ph,220)}" alt="" loading="lazy" onerror="this.remove()"></button>`).join("");
+$$("#modalThumbs [data-thumb]").forEach(b=>b.addEventListener("click",()=>showPhoto(+b.dataset.thumb)));
+showPhoto(0);
+$("#modalBack").classList.add("open");document.body.style.overflow="hidden";
+$("#modalClose").focus();}
+function showPhoto(i){
+galIdx=(i+galPhotos.length)%galPhotos.length;
+const img=$("#modalImg");img.style.visibility="visible";
+img.src=U(galPhotos[galIdx],1100);
+img.alt=modalProp.title+" — photo "+(galIdx+1)+" of "+galPhotos.length;
+img.onerror=()=>{img.style.visibility="hidden";};
+$("#galCount").textContent=(galIdx+1)+" / "+galPhotos.length;
+$$("#modalThumbs [data-thumb]").forEach((b,j)=>b.classList.toggle("on",j===galIdx));}
+function closeModal(){$("#modalBack").classList.remove("open");document.body.style.overflow="";}
+$("#modalClose").addEventListener("click",closeModal);
+$("#modalBack").addEventListener("click",e=>{if(e.target.id==="modalBack")closeModal();});
+$("#galPrev").addEventListener("click",()=>showPhoto(galIdx-1));
+$("#galNext").addEventListener("click",()=>showPhoto(galIdx+1));
+document.addEventListener("keydown",e=>{if(!$("#modalBack").classList.contains("open"))return;
+if(e.key==="ArrowLeft")showPhoto(galIdx-1);if(e.key==="ArrowRight")showPhoto(galIdx+1);});
+let touchX=null;
+$("#modalGallery").addEventListener("touchstart",e=>{touchX=e.touches[0].clientX;},{passive:true});
+$("#modalGallery").addEventListener("touchend",e=>{if(touchX===null)return;
+const dx=e.changedTouches[0].clientX-touchX;
+if(Math.abs(dx)>42)showPhoto(galIdx+(dx<0?1:-1));touchX=null;},{passive:true});
+$("#modalBook").addEventListener("click",()=>{closeModal();bookVisit(modalProp.id);});
+$("#modalEmi").addEventListener("click",()=>{
+if(modalProp.deal==="Rent"){toast("This home is for rent, so there is no loan payment.",true);return;}
+closeModal();$("#cPrice").value=Math.min(80000000,Math.max(3000000,modalProp.price));
+calcEMI();location.hash="#calculator";if(location.hash==="#calculator")route();
+toast("Monthly payment estimated for "+modalProp.title+".");});
+function bookVisit(id){
+$("#vProperty").value=String(id);location.hash="#contact";if(location.hash==="#contact")route();
+const p=PROPS.find(x=>x.id===id);
+toast("Visit form ready for: "+p.title);
+setTimeout(()=>$("#vName").focus({preventScroll:true}),450);}
+/* ---------- Agents ---------- */
+$("#agentGrid").innerHTML=AGENTS.map((a,i)=>`
+<article class="agent-card reveal">
+<img class="agent-ava" src="${U(a.img,300)}" alt="Portrait of ${a.name}, ${a.role}" loading="lazy" onerror="this.remove()">
+<h3>${a.name}</h3><p class="agent-role">${a.role}</p>
+<p>${a.bio}</p>
+<div class="agent-stats">
+<div><strong>${a.sales}</strong><span>Homes sold</span></div>
+<div><strong>${a.years} yrs</strong><span>Experience</span></div>
+<div><strong>${a.rating} ★</strong><span>Rating</span></div>
+</div>
+<p style="font-weight:700;color:var(--forest)">${a.area}</p>
+<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+<a class="btn btn-forest btn-sm" href="https://wa.me/923001234567?text=${encodeURIComponent("Hello "+a.name+", I am looking for a home in "+a.area+".")}" target="_blank" rel="noopener">WhatsApp ${a.name.split(" ")[0]}</a>
+<button class="btn btn-ghost btn-sm" data-agent-props="${i}">View Homes</button>
+</div></article>`).join("");
+$$("[data-agent-props]").forEach(b=>b.addEventListener("click",()=>{
+const a=AGENTS[+b.dataset.agentProps];
+state.search=a.area.split(" &")[0].replace("All areas","");$("#fSearch").value=state.search;
+setType("all");location.hash="#properties";if(location.hash==="#properties")route();}));
+/* ---------- FAQ ---------- */
+const FAQS=[
+["Do you charge buyers a fee for visits?","No. Property visits and honest advice are free. Our commission is agreed in writing before any booking, so there are never surprise charges later."],
+["Are the documents of these homes verified?","Yes. Before a home is listed, we check ownership records and society status. If anything is unclear, we tell you before you pay a single rupee."],
+["Can you help with a home loan?","Yes. We prepare your bank file, compare monthly payments using our calculator, and stay with you until the loan is approved and the transfer is complete."],
+["What extra costs should I plan for?","Besides the price, plan for transfer fees, stamp duty and registration. Your agent will give you an exact written estimate for the home you choose."],
+["Can I sell my home through GreenKey?","Of course. Book a free valuation visit and we will suggest a price based on real recent sales in your street, then handle photos, buyers and paperwork."]];
+function faqHTML(){return FAQS.map(([q,a])=>`
+<div class="faq-item"><button class="faq-q" aria-expanded="false">${q}
+<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9.5 6 6 6-6"/></svg></button>
+<div class="faq-a"><p>${a}</p></div></div>`).join("");}
+$("#faqHome").innerHTML=faqHTML();$("#faqAbout").innerHTML=faqHTML();
+$$(".faq-item").forEach(item=>{
+const btn=item.querySelector(".faq-q"),panel=item.querySelector(".faq-a");
+btn.addEventListener("click",()=>{
+const open=item.classList.contains("open");
+item.parentElement.querySelectorAll(".faq-item.open").forEach(o=>{o.classList.remove("open");
+o.querySelector(".faq-a").style.maxHeight="0";o.querySelector(".faq-q").setAttribute("aria-expanded","false");});
+if(!open){item.classList.add("open");panel.style.maxHeight=panel.scrollHeight+"px";btn.setAttribute("aria-expanded","true");}});});
+/* ---------- Testimonials ---------- */
+const TESTIS=[
+{q:"\"We saw six homes in one weekend and nobody pushed us to decide. The documents were checked before we paid anything. That honesty is rare.\"",n:"Ahmed & Sana Raza",m:"Bought in Bahria Town · sample review",img:"1438761681033-6461ffad8d80"},
+{q:"\"As a first-time buyer I understood every step — loan, taxes, transfer. My agent answered on WhatsApp the same day, every time.\"",n:"Maryam Siddiqui",m:"Bought in Johar Town · sample review",img:"1580489944761-15a19d654956"},
+{q:"\"They sold our family home in three weeks at a fair price and handled buyers so we never had strangers at our door.\"",n:"Chaudhry Naveed",m:"Sold in Model Town · sample review",img:"1472099645785-5658abf4ff4e"}];
+let testiIdx=0,testiTimer=null;
+function showTesti(i){
+testiIdx=(i+TESTIS.length)%TESTIS.length;const t=TESTIS[testiIdx];
+$("#testiQuote").textContent=t.q;$("#testiName").textContent=t.n;$("#testiMeta").textContent=t.m;
+const img=$("#testiImg");img.style.visibility="visible";img.src=U(t.img,160);
+$$("#testiDots button").forEach((d,j)=>d.classList.toggle("on",j===testiIdx));}
+$("#testiDots").innerHTML=TESTIS.map((_,i)=>`<button aria-label="Show client story ${i+1}"></button>`).join("");
+$$("#testiDots button").forEach((d,i)=>d.addEventListener("click",()=>{showTesti(i);restartTesti();}));
+function restartTesti(){clearInterval(testiTimer);if(!reduced)testiTimer=setInterval(()=>showTesti(testiIdx+1),5600);}
+showTesti(0);restartTesti();
+/* ---------- EMI calculator ---------- */
+function calcEMI(){
+const price=+$("#cPrice").value,downPct=+$("#cDown").value,years=+$("#cYears").value,rate=+$("#cRate").value;
+const down=price*downPct/100,loan=price-down,r=rate/1200,n=years*12;
+const monthly=r>0?loan*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1):loan/n;
+const interest=monthly*n-loan;
+$("#oPrice").textContent=fmtRs(price);
+$("#oDown").textContent=downPct+"% · "+fmtRs(down);
+$("#oYears").textContent=years+" years";
+$("#oRate").textContent=rate+"%";
+$("#rMonthly").textContent=fmtFull(monthly);
+$("#rSummary").textContent="For a "+fmtRs(price)+" home with "+fmtRs(down)+" down, over "+years+" years at "+rate+"% interest.";
+$("#rLoan").textContent=fmtFull(loan);
+$("#rInterest").textContent=fmtFull(interest);
+$("#rDown").textContent=fmtFull(down);
+const total=loan+interest;
+$("#barPrincipal").style.width=(loan/total*100)+"%";
+$("#barInterest").style.width=(interest/total*100)+"%";
+$("#calcWhats").href="https://wa.me/923001234567?text="+encodeURIComponent(
+"Hello GreenKey Properties, my monthly payment estimate: home "+fmtRs(price)+", down payment "+fmtRs(down)+
+" ("+downPct+"%), "+years+" years at "+rate+"% = "+fmtFull(monthly)+" per month. Please guide me about a home loan.");}
+["cPrice","cDown","cYears","cRate"].forEach(id=>$("#"+id).addEventListener("input",calcEMI));
+calcEMI();
+/* ---------- Visit booking ---------- */
+$("#vProperty").innerHTML='<option value="">Select a property</option>'+PROPS.map(p=>
+`<option value="${p.id}">${p.title} — ${p.area} (${fmtRs(p.price)}${p.deal==="Rent"?"/month":""})</option>`).join("");
+const today=new Date();const iso=d=>d.toISOString().slice(0,10);
+$("#vDate").min=iso(today);
+const maxD=new Date(today);maxD.setDate(maxD.getDate()+30);$("#vDate").max=iso(maxD);
+let visits=JSON.parse(localStorage.getItem("gk-visits")||"[]");
+function setInvalid(id,bad){$("#"+id).closest(".field").classList.toggle("invalid",bad);return !bad;}
+$("#visitForm").addEventListener("submit",e=>{
+e.preventDefault();
+if($("#vHoney").value){toast("Thank you. We will contact you soon.");return;}
+const name=$("#vName").value.trim(),phone=$("#vPhone").value.replace(/[\s-]/g,""),
+prop=$("#vProperty").value,date=$("#vDate").value,time=$("#vTime").value;
+let ok=true;
+ok=setInvalid("vName",name.length<3)&&ok;
+ok=setInvalid("vPhone",!/^(\+92|0)3\d{9}$/.test(phone))&&ok;
+ok=setInvalid("vProperty",!prop)&&ok;
+ok=setInvalid("vDate",!date||date<iso(new Date()))&&ok;
+ok=setInvalid("vTime",!time)&&ok;
+const consent=$("#vConsent").checked;
+$("#consentErr").style.display=consent?"none":"block";ok=consent&&ok;
+if(!ok){toast("Please fix the highlighted fields.",true);return;}
+const btn=$("#visitSubmit");btn.disabled=true;
+btn.innerHTML='<span class="spin"></span> Booking your visit…';
+setTimeout(()=>{
+const p=PROPS.find(x=>x.id===+prop);
+visits.unshift({id:Date.now(),propId:p.id,name,phone:$("#vPhone").value.trim(),date,time,note:$("#vNote").value.trim()});
+localStorage.setItem("gk-visits",JSON.stringify(visits));
+renderVisits();
+btn.disabled=false;btn.textContent="Confirm Visit Booking";
+e.target.reset();
+toast("Visit booked for "+p.title+". We will confirm on WhatsApp.");
+const wa="https://wa.me/923001234567?text="+encodeURIComponent("Hello GreenKey Properties, I am "+name+". I booked a visit for "+p.title+" ("+p.area+") on "+date+" at "+time+". Please confirm.");
+setTimeout(()=>window.open(wa,"_blank","noopener"),700);
+},1100);});
+function holdDelete(btn,onDone){
+let raf=null,start=null;
+const fill=btn.querySelector(".fill");
+function step(ts){if(!start)start=ts;const k=Math.min(1,(ts-start)/900);
+fill.style.transform="scaleX("+k+")";
+if(k>=1){cleanup();onDone();return;}raf=requestAnimationFrame(step);}
+function begin(e){e.preventDefault();btn.classList.add("holding");start=null;raf=requestAnimationFrame(step);}
+function cleanup(){cancelAnimationFrame(raf);btn.classList.remove("holding");fill.style.transform="scaleX(0)";}
+btn.addEventListener("pointerdown",begin);
+["pointerup","pointerleave","pointercancel"].forEach(ev=>btn.addEventListener(ev,cleanup));
+btn.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();onDone();}});}
+function renderVisits(){
+const box=$("#savedVisits");
+$("#visitsEmpty").classList.toggle("show",visits.length===0);
+box.innerHTML=visits.map(v=>{const p=PROPS.find(x=>x.id===v.propId);if(!p)return "";
+const nice=new Date(v.date+"T00:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+return `<div class="saved-item">
+<img src="${U(p.img,240)}" alt="${p.title}" loading="lazy" onerror="this.remove()">
+<div class="grow"><h4>${p.title}</h4><p>${p.area} · ${nice} at ${v.time}<br>Booked for ${v.name} · ${v.phone}</p></div>
+<button class="hold-btn" data-del-visit="${v.id}" aria-label="Hold to cancel visit for ${p.title}"><span class="fill"></span><span>Hold to Cancel</span></button>
+</div>`;}).join("");
+box.querySelectorAll("[data-del-visit]").forEach(b=>holdDelete(b,()=>{
+visits=visits.filter(v=>v.id!==+b.dataset.delVisit);
+localStorage.setItem("gk-visits",JSON.stringify(visits));renderVisits();
+toast("Visit cancelled. You can book again any time.");}));}
+function renderSavedFavs(){
+const box=$("#savedFavs");if(!box)return;
+const list=PROPS.filter(p=>favs.has(p.id));
+$("#favsEmpty").classList.toggle("show",list.length===0);
+box.innerHTML=list.map(p=>`<div class="saved-item">
+<img src="${U(p.img,240)}" alt="${p.title}" loading="lazy" onerror="this.remove()">
+<div class="grow"><h4>${p.title}</h4><p>${p.area} · ${fmtRs(p.price)}${p.deal==="Rent"?" / month":""}</p></div>
+<button class="btn btn-forest btn-sm" data-view="${p.id}">View</button>
+<button class="hold-btn" data-del-fav="${p.id}" aria-label="Hold to remove ${p.title} from saved homes"><span class="fill"></span><span>Hold to Remove</span></button>
+</div>`).join("");
+box.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>openModal(+b.dataset.view)));
+box.querySelectorAll("[data-del-fav]").forEach(b=>holdDelete(b,()=>toggleFav(+b.dataset.delFav,null)));}
+renderVisits();renderSavedFavs();updateFavBadge();
+/* ---------- Newsletter ---------- */
+$("#newsForm").addEventListener("submit",e=>{e.preventDefault();
+const em=$("#newsEmail").value.trim();
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){toast("Please enter a valid email address.",true);return;}
+$("#newsEmail").value="";toast("Welcome aboard. New verified homes, once a week.");});
+/* ---------- Radial quick actions ---------- */
+const radial=$("#radial");
+$("#radialMain").addEventListener("click",e=>{e.stopPropagation();
+const open=radial.classList.toggle("open");
+$("#radialMain").setAttribute("aria-expanded",open);});
+document.addEventListener("click",e=>{if(!radial.contains(e.target))radial.classList.remove("open");});
+radial.querySelectorAll(".radial-item").forEach(a=>a.addEventListener("click",()=>radial.classList.remove("open")));
+/* ---------- Cookie strip ---------- */
+if(!localStorage.getItem("gk-cookie"))
+setTimeout(()=>$("#cookie").classList.add("show"),2600);
+function cookieChoice(v){localStorage.setItem("gk-cookie",v);$("#cookie").classList.remove("show");
+toast(v==="accepted"?"Thanks. Your saved homes will be remembered.":"No problem. Only essential storage will be used.");}
+$("#cookieOk").addEventListener("click",()=>cookieChoice("accepted"));
+$("#cookieNo").addEventListener("click",()=>cookieChoice("declined"));
+/* ---------- Motion: reveal, counters, tilt, parallax, magnetic ---------- */
+const io=new IntersectionObserver(es=>es.forEach(en=>{
+if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);
+en.target.querySelectorAll("[data-count]").forEach(runCounter);
+if(en.target.dataset&&en.target.dataset.count)runCounter(en.target);}}),{threshold:.14});
+function observeReveals(){$$(".reveal:not(.in)").forEach(el=>io.observe(el));
+$$("[data-count]").forEach(el=>io.observe(el.parentElement||el));}
+function runCounter(el){
+if(el.dataset.done)return;el.dataset.done="1";
+const target=+el.dataset.count;if(reduced){el.textContent=target;return;}
+const t0=performance.now(),dur=1400;
+(function tick(t){const k=Math.min(1,(t-t0)/dur);
+el.textContent=Math.round(target*(1-Math.pow(1-k,3)));
+if(k<1)requestAnimationFrame(tick);})(t0);}
+function attachTilt(scope){
+if(reduced||!matchMedia("(pointer:fine)").matches)return;
+scope.querySelectorAll(".tilt").forEach(card=>{
+if(card.dataset.tilt)return;card.dataset.tilt="1";
+card.addEventListener("mousemove",e=>{
+const r=card.getBoundingClientRect();
+const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+card.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg) translateY(-4px)`;});
+card.addEventListener("mouseleave",()=>{card.style.transform="";});});}
+const heroPhoto=$("#heroPhoto");
+if(heroPhoto&&!reduced&&matchMedia("(pointer:fine)").matches){
+$(".hero").addEventListener("mousemove",e=>{
+const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+heroPhoto.style.transform=`rotateY(${x*7}deg) rotateX(${-y*7}deg)`;
+$$(".hero .glass").forEach((g,i)=>{g.style.translate=`${x*(10+i*8)}px ${y*(8+i*6)}px`;});});}
+if(!reduced&&matchMedia("(pointer:fine)").matches){
+$$(".magnetic").forEach(btn=>{
+btn.addEventListener("mousemove",e=>{const r=btn.getBoundingClientRect();
+btn.style.translate=`${(e.clientX-r.left-r.width/2)*.14}px ${(e.clientY-r.top-r.height/2)*.22}px`;});
+btn.addEventListener("mouseleave",()=>{btn.style.translate="";});});}
+/* Drag-scroll rail */
+const rail=$("#areaRail");let drag=null;
+rail.addEventListener("pointerdown",e=>{drag={x:e.clientX,left:rail.scrollLeft,moved:false};rail.classList.add("dragging");});
+rail.addEventListener("pointermove",e=>{if(!drag)return;const dx=e.clientX-drag.x;
+if(Math.abs(dx)>6)drag.moved=true;rail.scrollLeft=drag.left-dx;});
+["pointerup","pointercancel","pointerleave"].forEach(ev=>rail.addEventListener(ev,()=>{
+setTimeout(()=>rail.classList.remove("dragging"),50);drag=null;}));
+rail.addEventListener("click",e=>{if(rail.classList.contains("dragging")&&drag===null&&e.detail===0)return;},true);
+/* Scroll progress + parallax orbs */
+addEventListener("scroll",()=>{
+const h=document.documentElement;
+const max=h.scrollHeight-innerHeight;
+$("#progress").style.width=(max>0?scrollY/max*100:0)+"%";
+if(!reduced)$$(".hero-orb").forEach((o,i)=>{o.style.transform=`translateY(${scrollY*(0.06+i*0.05)}px)`;});
+},{passive:true});
+/* ---------- Init ---------- */
+$("#year").textContent=new Date().getFullYear();
+renderProps();route();observeReveals();moveGlide();
+addEventListener("load",()=>setTimeout(()=>{$("#skeleton").classList.add("done");moveGlide();},420));
+setTimeout(()=>$("#skeleton").classList.add("done"),2400);
+</script>
+</body>
+</html>

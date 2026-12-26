@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#0d3b21"/>
+<circle cx="1050" cy="70" r="260" fill="#14532d"/>
+<circle cx="1120" cy="560" r="190" fill="#c73e1d" opacity="0.85"/>
+<rect x="80" y="86" width="86" height="86" rx="20" fill="#14532d" stroke="#faf6ec" stroke-width="3"/>
+<path d="M96 132 123 108l27 24" fill="none" stroke="#faf6ec" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M103 128v30h40v-30" fill="none" stroke="#faf6ec" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="123" cy="141" r="6" fill="none" stroke="#ff8a66" stroke-width="5"/>
+<path d="M123 147v8" stroke="#ff8a66" stroke-width="5" stroke-linecap="round"/>
+<text x="80" y="268" font-family="Georgia, serif" font-size="84" font-weight="bold" fill="#faf6ec">GreenKey Properties</text>
+<text x="82" y="338" font-family="Arial, sans-serif" font-size="40" fill="#d7e8d8">Find a home your family will love to live in</text>
+<text x="82" y="402" font-family="Arial, sans-serif" font-size="31" fill="#b9d6bf">Verified homes · Clear prices in Rs · Easy visit booking</text>
+<rect x="80" y="452" width="430" height="72" rx="16" fill="#c73e1d"/>
+<text x="112" y="499" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#ffffff">Call 0300-1234567</text>
+<text x="82" y="578" font-family="Arial, sans-serif" font-size="25" fill="#9fc4ae">Demo website — sample content</text>
+</svg>
